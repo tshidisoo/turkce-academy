@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/style.css"><script src="assets/config.js"></script><script src="assets/app.js"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Alphabet</title></head><body><main>
+<h1>🔤 Alphabet Sound Board</h1>
+<p>Tap a letter to hear it, then its example word. <b>Red tiles</b> are the letters English doesn't have or says differently.</p>
+<div class="row"><button id="modeLearn">Learn</button><button class="secondary" id="modeQuiz">Listen &amp; Pick quiz</button></div>
+<div id="learn" class="card"><div class="grid" id="grid"></div><p id="info" class="big" style="font-size:1.3rem"></p></div>
+<div id="quiz" class="card" hidden>
+ <p>Listen and tap the letter you hear. <span id="qn"></span></p>
+ <div class="progress"><i id="bar" style="width:0"></i></div>
+ <p class="row"><button id="again">🔊 Play again</button></p>
+ <div class="grid" id="qgrid"></div><div id="qstatus"></div>
+</div>
+<script>
+const A=[['a','a','araba','car',1],['b','be','balık','fish'],['c','ce','cami','mosque',1],['ç','çe','çay','tea',1],['d','de','dolmuş','shared minibus'],['e','e','ev','house'],['f','fe','fırın','bakery'],['g','ge','göz','eye'],['ğ','yumuşak ge','dağ','mountain',1],['h','he','hastane','hospital'],['ı','ı','ılık','lukewarm',1],['i','i','iş','work'],['j','je','jeton','token',1],['k','ke','kahve','coffee'],['l','le','limon','lemon'],['m','me','market','supermarket'],['n','ne','nane','mint'],['o','o','otobüs','bus'],['ö','ö','öğle','noon',1],['p','pe','para','money'],['r','re','resim','picture',1],['s','se','su','water'],['ş','şe','şeker','sugar',1],['t','te','taksi','taxi'],['u','u','uçak','plane'],['ü','ü','üzüm','grapes',1],['v','ve','vapur','ferry',1],['y','ye','yol','road'],['z','ze','zaman','time']];
+App.header('Alphabet');
+const L=App.lesson; const VOW='aeıioöuü';
+// Lesson 1 focuses on vowels, lesson 2 on the tricky consonants, otherwise all letters.
+const pool=L===1?A.filter(x=>VOW.includes(x[0])):L===2?A.filter(x=>x[4]&&!VOW.includes(x[0])):A;
+const grid=document.getElementById('grid'),info=document.getElementById('info');
+const heard=new Set();
+A.forEach(x=>{const t=document.createElement('div');t.className='tile'+(x[4]?' special':'');t.innerHTML=`<b>${x[0].toLocaleUpperCase('tr')}${x[0]}</b><small>${x[2]}</small>`;
+ t.onclick=()=>{App.say(VOW.includes(x[0])?x[0]:x[1]);setTimeout(()=>App.say(x[2]),900);info.innerHTML=`<b>${x[0]}</b> · ${x[2]} = ${x[3]}`;heard.add(x[0]);};grid.append(t);});
+let qs=[],i=0,score=0;
+function startQuiz(){document.getElementById('learn').hidden=true;document.getElementById('quiz').hidden=false;qs=App.shuffle(pool).slice(0,10);i=0;score=0;next();}
+function next(){const bar=document.getElementById('bar');bar.style.width=(i*10)+'%';const st=document.getElementById('qstatus');
+ if(i>=qs.length){finish();return;}document.getElementById('qn').textContent=`(${i+1}/${qs.length})`;
+ const q=qs[i];const opts=App.shuffle([q,...App.shuffle(pool.filter(x=>x!==q)).slice(0,Math.min(5,pool.length-1))]);
+ const g=document.getElementById('qgrid');g.innerHTML='';opts.forEach(o=>{const b=document.createElement('button');b.className='tile';b.innerHTML=`<b>${o[0]}</b>`;
+ b.onclick=()=>{if(o===q){score++;b.style.borderColor='green';}else{b.style.borderColor='red';}setTimeout(()=>{i++;next();},600);};g.append(b);});
+ play();}
+function play(){const q=qs[i];App.say(q[2]);}
+async function finish(){const st=document.getElementById('qstatus');document.getElementById('qgrid').innerHTML=`<p class="big">${score}/${qs.length}</p>`;
+ st.className='status info';st.textContent='Sending…';App.status(st,await App.report('Alphabet Listen & Pick',{score,total:qs.length,letters_practised:heard.size}));
+ const b=document.createElement('button');b.textContent='Try again';b.onclick=startQuiz;st.after(b);}
+document.getElementById('again').onclick=play;
+document.getElementById('modeQuiz').onclick=startQuiz;
+document.getElementById('modeLearn').onclick=()=>{document.getElementById('learn').hidden=false;document.getElementById('quiz').hidden=true;};
+</script></main></body></html>

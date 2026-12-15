@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/style.css"><script src="assets/config.js"></script><script src="assets/app.js"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Flashcards</title></head><body><main>
+<h1 id="t">🃏 Flashcards</h1><p>Tap the card to flip it. 🔊 to hear it. Sort each card: <b>Got it</b> or <b>Again</b>. "Again" cards come back.</p>
+<div class="card" id="card" style="cursor:pointer;min-height:180px;display:flex;flex-direction:column;justify-content:center"><p class="big" id="front"></p><p id="back" style="text-align:center;font-size:1.2rem"></p></div>
+<p class="row" style="justify-content:center"><button class="secondary" id="hear">🔊</button><button id="again" class="secondary">↺ Again</button><button id="got">✔ Got it</button></p>
+<p id="left" style="text-align:center"></p><div id="st"></div>
+<script>
+App.header('Flashcards');
+const clean=s=>s.replace(/\s*\(.*?\)\s*/g,' ').trim();
+(async()=>{const d=await App.lessonData();document.getElementById('t').textContent='🃏 '+d.title;
+ let deck=App.shuffle(d.phrases.filter(p=>p[2]&&p[2]!=='—').map(p=>({tr:p[0],say:p[1],en:p[2]})));const total=deck.length;let tries=0,shown=false;
+ const front=document.getElementById('front'),back=document.getElementById('back');
+ // Show English first so she practises producing Turkish.
+ function show(){if(!deck.length)return finish();shown=false;front.textContent=deck[0].en;back.textContent='';document.getElementById('left').textContent=deck.length+' cards left';}
+ function flip(){shown=true;back.innerHTML=`<b>${deck[0].tr}</b>${deck[0].say?'<br><small>say: '+deck[0].say+'</small>':''}`;App.say(clean(deck[0].tr).replace(/\.\.\./g,''));}
+ document.getElementById('card').onclick=flip;document.getElementById('hear').onclick=()=>App.say(clean(deck[0].tr));
+ document.getElementById('got').onclick=()=>{if(!shown)return flip();tries++;deck.shift();show();};
+ document.getElementById('again').onclick=()=>{if(!shown)return flip();tries++;deck.push(deck.shift());show();};
+ async function finish(){front.textContent='🎉 Bitti! (Done!)';back.textContent=`${total} cards in ${tries} tries`;const s=document.getElementById('st');s.className='status info';s.textContent='Sending…';
+  App.status(s,await App.report('Flashcards: '+d.title,{score:total,total:tries,cards:total,tries}));}
+ show();})();
+</script></main></body></html>

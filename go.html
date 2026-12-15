@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/style.css"><script src="assets/config.js"></script><script src="assets/app.js"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Web activity</title></head><body><main>
+<h1 id="t">Web activity</h1><div class="card"><p id="what"></p>
+<p class="row"><a class="btn" id="open" target="_blank" rel="noopener">Open it ↗</a></p>
+<p>When you've finished, come back to this tab and tap:</p>
+<label>How did it go?</label><select id="feel"><option>😀 Easy</option><option selected>🙂 OK</option><option>😕 Hard</option></select>
+<p class="row" style="margin-top:.8rem"><button id="done">✅ I finished this</button></p><div id="st"></div></div>
+<script>
+App.header('Web activity');
+(async()=>{const d=await App.lessonData();const r=d.web[parseInt(Q.get('r')||'1')-1];
+ document.getElementById('t').textContent=r.name;document.getElementById('what').textContent=`Lesson ${d.n} · ${d.title}. Task: ${r.what}.`;
+ const o=document.getElementById('open');o.href=r.url;let opened=null;o.onclick=()=>{opened=Date.now();};
+ document.getElementById('done').onclick=async e=>{e.target.disabled=true;
+  const mins=opened?Math.round((Date.now()-opened)/60000):null;
+  App.status(document.getElementById('st'),await App.report('Web: '+r.name,{feeling:document.getElementById('feel').value,minutes_since_opened:mins}));};
+})();
+</script></main></body></html>

@@ -1,0 +1,1449 @@
+[
+ {
+  "n": 1,
+  "week": 1,
+  "title": "The alphabet: 8 vowels",
+  "goal": "Read and say the 8 Turkish vowels: a e ı i o ö u ü.",
+  "phrases": [
+   [
+    "a",
+    "ah (as in 'father')",
+    "—"
+   ],
+   [
+    "e",
+    "eh (as in 'bed')",
+    "—"
+   ],
+   [
+    "ı",
+    "uh, lips flat (like the 'e' in 'taken')",
+    "—"
+   ],
+   [
+    "i",
+    "ee (as in 'see')",
+    "—"
+   ],
+   [
+    "o",
+    "oh",
+    "—"
+   ],
+   [
+    "ö",
+    "say 'eh' with rounded lips (German ö)",
+    "—"
+   ],
+   [
+    "u",
+    "oo (as in 'food')",
+    "—"
+   ],
+   [
+    "ü",
+    "say 'ee' with rounded lips (German ü)",
+    "—"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Language Transfer, Intro to Turkish, tracks 1-3",
+    "url": "https://www.languagetransfer.org/turkish",
+    "what": "Listen and answer out loud, 15 min"
+   }
+  ],
+  "activity": {
+   "name": "Alphabet Sound Board (click each letter to hear it)",
+   "slug": "alphabet"
+  },
+  "mission": "Find 3 shop signs near you and read the vowels out loud.",
+  "live": false
+ },
+ {
+  "n": 2,
+  "week": 1,
+  "title": "The alphabet: tricky consonants",
+  "goal": "Say the consonants English speakers get wrong (c ç ğ j ş r v), and know Turkish is read exactly as written.",
+  "phrases": [
+   [
+    "c",
+    "j (as in 'jam')",
+    "cami = mosque"
+   ],
+   [
+    "ç",
+    "ch (as in 'church')",
+    "çay = tea"
+   ],
+   [
+    "ş",
+    "sh (as in 'shop')",
+    "şehir = city"
+   ],
+   [
+    "ğ",
+    "silent, makes the vowel before it longer",
+    "dağ = mountain"
+   ],
+   [
+    "j",
+    "zh (as in 'measure')",
+    "jeton = token"
+   ],
+   [
+    "r",
+    "tapped r, softer at the end of words",
+    "bir = one"
+   ],
+   [
+    "v",
+    "soft v/w",
+    "ev = house"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Forvo: hear real Turkish speakers say any word",
+    "url": "https://forvo.com/languages/tr/",
+    "what": "Look up çay, şehir, dağ, cami"
+   }
+  ],
+  "activity": {
+   "name": "Alphabet Sound Board, consonants + Listen & Pick quiz",
+   "slug": "alphabet"
+  },
+  "mission": "Say your street name and your workplace name to yourself, letter by letter.",
+  "live": false
+ },
+ {
+  "n": 3,
+  "week": 1,
+  "title": "Reading real words",
+  "goal": "Read any Turkish word aloud using the letter rules.",
+  "phrases": [
+   [
+    "merhaba",
+    "mer-ha-ba",
+    "hello"
+   ],
+   [
+    "teşekkürler",
+    "te-shek-kür-ler",
+    "thanks"
+   ],
+   [
+    "güle güle",
+    "gü-le gü-le",
+    "bye (said by the one staying)"
+   ],
+   [
+    "hoşça kal",
+    "hosh-cha kal",
+    "bye (said by the one leaving)"
+   ],
+   [
+    "evet / hayır",
+    "e-vet / ha-yuhr",
+    "yes / no"
+   ],
+   [
+    "tamam",
+    "ta-mam",
+    "okay"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Language Transfer, tracks 4-6",
+    "url": "https://www.languagetransfer.org/turkish",
+    "what": "15 min"
+   }
+  ],
+  "activity": {
+   "name": "Read-it-out-loud word reader (hear each word after you try it)",
+   "slug": "reader"
+  },
+  "mission": "Read 10 words on signs, menus or packaging today. Check 3 of them on Forvo.",
+  "live": false
+ },
+ {
+  "n": 4,
+  "week": 1,
+  "title": "Greetings & politeness (LIVE with teacher)",
+  "goal": "Greet people, say please/thank you and survive the first 30 seconds of any conversation.",
+  "phrases": [
+   [
+    "Günaydın",
+    "gün-ay-duhn",
+    "Good morning"
+   ],
+   [
+    "İyi akşamlar",
+    "ee-yee ak-sham-lar",
+    "Good evening"
+   ],
+   [
+    "Nasılsınız?",
+    "na-suhl-suh-nuhz",
+    "How are you? (polite)"
+   ],
+   [
+    "İyiyim, teşekkürler",
+    "ee-yee-yim",
+    "I'm fine, thanks"
+   ],
+   [
+    "Lütfen",
+    "lüt-fen",
+    "Please"
+   ],
+   [
+    "Pardon / Affedersiniz",
+    "af-fe-der-si-niz",
+    "Excuse me"
+   ],
+   [
+    "Anlamadım",
+    "an-la-ma-duhm",
+    "I didn't understand"
+   ],
+   [
+    "Yavaş lütfen",
+    "ya-vash",
+    "Slowly please"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Duolingo Turkish, unit 1",
+    "url": "https://www.duolingo.com/course/tr/en/Learn-Turkish",
+    "what": "2 lessons, 10 min"
+   }
+  ],
+  "activity": {
+   "name": "Week 1 Quiz (letters + greetings)",
+   "slug": "quiz.html?id=W1"
+  },
+  "mission": "Greet your neighbour or the bakkal (corner shop) owner in Turkish and say 'Teşekkürler'.",
+  "live": true
+ },
+ {
+  "n": 5,
+  "week": 2,
+  "title": "Introducing yourself",
+  "goal": "Say your name, where you are from and what you do.",
+  "phrases": [
+   [
+    "Benim adım ...",
+    "be-nim a-duhm",
+    "My name is ..."
+   ],
+   [
+    "Adınız ne?",
+    "a-duh-nuhz ne",
+    "What is your name?"
+   ],
+   [
+    "Memnun oldum",
+    "mem-nun ol-dum",
+    "Nice to meet you"
+   ],
+   [
+    "Ben ...'lıyım",
+    "",
+    "I am from ... (e.g. Güney Afrikalıyım = I'm South African)"
+   ],
+   [
+    "... olarak çalışıyorum",
+    "",
+    "I work as a ..."
+   ],
+   [
+    "Türkçe öğreniyorum",
+    "türk-che ö-re-ni-yo-rum",
+    "I'm learning Turkish"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Language Transfer, tracks 7-10",
+    "url": "https://www.languagetransfer.org/turkish",
+    "what": "20 min"
+   },
+   {
+    "name": "Türkçe Öğreniyorum (free A1 platform, register once), Module 1",
+    "url": "https://turkish.yasar.edu.tr/?l=en",
+    "what": "Lecture video + drama video"
+   }
+  ],
+  "activity": {
+   "name": "Introduce-yourself builder (fill in, hear it, practise)",
+   "slug": "flashcards.html?set=intro"
+  },
+  "mission": "Introduce yourself to one colleague in Turkish.",
+  "live": false
+ },
+ {
+  "n": 6,
+  "week": 2,
+  "title": "Numbers 0-20",
+  "goal": "Count to 20 and catch numbers when people say them.",
+  "phrases": [
+   [
+    "sıfır, bir, iki, üç, dört",
+    "",
+    "0, 1, 2, 3, 4"
+   ],
+   [
+    "beş, altı, yedi, sekiz, dokuz",
+    "",
+    "5, 6, 7, 8, 9"
+   ],
+   [
+    "on",
+    "",
+    "10"
+   ],
+   [
+    "on bir ... on dokuz",
+    "",
+    "11 ... 19 (10+1 ... 10+9)"
+   ],
+   [
+    "yirmi",
+    "",
+    "20"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Duolingo Turkish, numbers lessons",
+    "url": "https://www.duolingo.com/course/tr/en/Learn-Turkish",
+    "what": "10 min"
+   }
+  ],
+  "activity": {
+   "name": "Number Trainer (hear a number, type it)",
+   "slug": "numbers"
+  },
+  "mission": "Read out your phone number in Turkish.",
+  "live": false
+ },
+ {
+  "n": 7,
+  "week": 2,
+  "title": "Big numbers & money",
+  "goal": "Understand prices in lira up to 1000.",
+  "phrases": [
+   [
+    "otuz, kırk, elli, altmış",
+    "",
+    "30, 40, 50, 60"
+   ],
+   [
+    "yetmiş, seksen, doksan",
+    "",
+    "70, 80, 90"
+   ],
+   [
+    "yüz / bin",
+    "",
+    "100 / 1000"
+   ],
+   [
+    "Kaç lira?",
+    "kach li-ra",
+    "How many lira?"
+   ],
+   [
+    "Ne kadar?",
+    "ne ka-dar",
+    "How much?"
+   ],
+   [
+    "Pahalı / ucuz",
+    "pa-ha-luh / u-juz",
+    "expensive / cheap"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Türkçe Öğreniyorum, numbers module listening activities",
+    "url": "https://turkish.yasar.edu.tr/?l=en",
+    "what": "15 min"
+   }
+  ],
+  "activity": {
+   "name": "Price Listening game (hear a price, pick it)",
+   "slug": "numbers"
+  },
+  "mission": "At a shop, ask 'Ne kadar?' and understand the answer without looking at the screen.",
+  "live": false
+ },
+ {
+  "n": 8,
+  "week": 2,
+  "title": "Days, time words & review (LIVE with teacher)",
+  "goal": "Use days of the week and 'today/tomorrow' to make plans.",
+  "phrases": [
+   [
+    "Pazartesi, Salı, Çarşamba",
+    "",
+    "Mon, Tue, Wed"
+   ],
+   [
+    "Perşembe, Cuma",
+    "",
+    "Thu, Fri"
+   ],
+   [
+    "Cumartesi, Pazar",
+    "",
+    "Sat, Sun"
+   ],
+   [
+    "bugün / yarın / dün",
+    "",
+    "today / tomorrow / yesterday"
+   ],
+   [
+    "sabah / öğle / akşam",
+    "",
+    "morning / noon / evening"
+   ]
+  ],
+  "web": [],
+  "activity": {
+   "name": "Week 2 Quiz (intro, numbers, prices, days)",
+   "slug": "quiz.html?id=W2"
+  },
+  "mission": "Book or confirm one thing (a meeting, a delivery) using a Turkish day name.",
+  "live": true
+ },
+ {
+  "n": 9,
+  "week": 3,
+  "title": "At the market & the bakkal",
+  "goal": "Ask if something is available and say how much you want.",
+  "phrases": [
+   [
+    "... var mı?",
+    "var muh",
+    "Is there ...? / Do you have ...?"
+   ],
+   [
+    "Var / Yok",
+    "",
+    "There is / There isn't"
+   ],
+   [
+    "Bir kilo domates lütfen",
+    "",
+    "A kilo of tomatoes, please"
+   ],
+   [
+    "Yarım kilo",
+    "ya-ruhm",
+    "Half a kilo"
+   ],
+   [
+    "Bu / şu",
+    "",
+    "this / that"
+   ],
+   [
+    "Poşet",
+    "po-shet",
+    "plastic bag"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Language Transfer, tracks 11-14",
+    "url": "https://www.languagetransfer.org/turkish",
+    "what": "20 min"
+   }
+  ],
+  "activity": {
+   "name": "Market phrases flashcards",
+   "slug": "flashcards.html?set=market"
+  },
+  "mission": "Buy fruit or vegetables at a pazar (street market) using only Turkish.",
+  "live": false
+ },
+ {
+  "n": 10,
+  "week": 3,
+  "title": "Café & restaurant",
+  "goal": "Order food and drinks and ask for the bill.",
+  "phrases": [
+   [
+    "Bir çay lütfen",
+    "",
+    "One tea, please"
+   ],
+   [
+    "... istiyorum",
+    "is-ti-yo-rum",
+    "I want ..."
+   ],
+   [
+    "Menü alabilir miyim?",
+    "",
+    "Can I have the menu?"
+   ],
+   [
+    "Hesap lütfen",
+    "he-sap",
+    "The bill, please"
+   ],
+   [
+    "Su, ekmek, tavuk, et",
+    "",
+    "water, bread, chicken, meat"
+   ],
+   [
+    "Afiyet olsun",
+    "a-fi-yet ol-sun",
+    "Enjoy your meal"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Duolingo Turkish, food lessons",
+    "url": "https://www.duolingo.com/course/tr/en/Learn-Turkish",
+    "what": "10 min"
+   }
+  ],
+  "activity": {
+   "name": "Café order role-play (choose the right reply)",
+   "slug": "quiz.html?id=L10"
+  },
+  "mission": "Order a full meal and ask for the bill in Turkish.",
+  "live": false
+ },
+ {
+  "n": 11,
+  "week": 3,
+  "title": "Plurals & vowel harmony",
+  "goal": "Make plurals with -ler/-lar and hear why Turkish endings change.",
+  "phrases": [
+   [
+    "ev → evler",
+    "",
+    "house → houses (e,i,ö,ü take -ler)"
+   ],
+   [
+    "kitap → kitaplar",
+    "",
+    "book → books (a,ı,o,u take -lar)"
+   ],
+   [
+    "elma → elmalar",
+    "",
+    "apple → apples"
+   ],
+   [
+    "öğrenci → öğrenciler",
+    "",
+    "student → students"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Language Transfer, tracks 15-18",
+    "url": "https://www.languagetransfer.org/turkish",
+    "what": "20 min"
+   }
+  ],
+  "activity": {
+   "name": "Vowel Harmony sorter (drag words into -ler or -lar)",
+   "slug": "harmony"
+  },
+  "mission": "Spot 5 plural words on signs (look for -ler / -lar).",
+  "live": false
+ },
+ {
+  "n": 12,
+  "week": 3,
+  "title": "Shopping review (LIVE with teacher)",
+  "goal": "Put weeks 1-3 together in a full shopping conversation.",
+  "phrases": [],
+  "web": [],
+  "activity": {
+   "name": "Week 3 Quiz",
+   "slug": "quiz.html?id=W3"
+  },
+  "mission": "Do a complete market trip in Turkish and tell your teacher how it went.",
+  "live": true
+ },
+ {
+  "n": 13,
+  "week": 4,
+  "title": "Asking for directions",
+  "goal": "Ask where something is and follow simple directions.",
+  "phrases": [
+   [
+    "... nerede?",
+    "ne-re-de",
+    "Where is ...?"
+   ],
+   [
+    "Sağ / sol",
+    "sa / sol",
+    "right / left"
+   ],
+   [
+    "Düz git",
+    "düz git",
+    "Go straight"
+   ],
+   [
+    "Yakın / uzak",
+    "",
+    "near / far"
+   ],
+   [
+    "Tuvalet nerede?",
+    "",
+    "Where is the toilet?"
+   ],
+   [
+    "Burada / orada",
+    "",
+    "here / there"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Türkçe Öğreniyorum, directions module",
+    "url": "https://turkish.yasar.edu.tr/?l=en",
+    "what": "Drama video + listening"
+   }
+  ],
+  "activity": {
+   "name": "Direction listening game (follow the arrows)",
+   "slug": "quiz.html?id=L13"
+  },
+  "mission": "Ask a stranger for directions to a place you already know, and check their answer.",
+  "live": false
+ },
+ {
+  "n": 14,
+  "week": 4,
+  "title": "Transport",
+  "goal": "Use buses, metro, dolmuş and taxis.",
+  "phrases": [
+   [
+    "İstanbulkart / kart",
+    "",
+    "transport card"
+   ],
+   [
+    "Bu otobüs ... gidiyor mu?",
+    "",
+    "Does this bus go to ...?"
+   ],
+   [
+    "İnecek var!",
+    "i-ne-jek var",
+    "Someone's getting off! (on a dolmuş/bus)"
+   ],
+   [
+    "Durak",
+    "du-rak",
+    "stop"
+   ],
+   [
+    "Buraya kadar lütfen",
+    "",
+    "Up to here, please (taxi)"
+   ],
+   [
+    "Bilet",
+    "",
+    "ticket"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Duolingo Turkish, travel lessons",
+    "url": "https://www.duolingo.com/course/tr/en/Learn-Turkish",
+    "what": "10 min"
+   }
+  ],
+  "activity": {
+   "name": "Transport phrases flashcards",
+   "slug": "flashcards.html?set=transport"
+  },
+  "mission": "Take one taxi or dolmuş ride and give the destination in Turkish.",
+  "live": false
+ },
+ {
+  "n": 15,
+  "week": 4,
+  "title": "Where things are: -de / -da",
+  "goal": "Say where you or things are (at home, at work, in Istanbul).",
+  "phrases": [
+   [
+    "evde",
+    "",
+    "at home"
+   ],
+   [
+    "işte",
+    "",
+    "at work"
+   ],
+   [
+    "İstanbul'da",
+    "",
+    "in Istanbul"
+   ],
+   [
+    "Neredesin?",
+    "ne-re-de-sin",
+    "Where are you?"
+   ],
+   [
+    "Otobüsteyim",
+    "",
+    "I'm on the bus"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Language Transfer, tracks 19-22",
+    "url": "https://www.languagetransfer.org/turkish",
+    "what": "20 min"
+   }
+  ],
+  "activity": {
+   "name": "Location ending quiz",
+   "slug": "quiz.html?id=L15"
+  },
+  "mission": "Send a WhatsApp voice note to your teacher saying where you are right now.",
+  "live": false
+ },
+ {
+  "n": 16,
+  "week": 4,
+  "title": "Telling time (LIVE with teacher)",
+  "goal": "Ask and tell the time and understand opening hours.",
+  "phrases": [
+   [
+    "Saat kaç?",
+    "sa-at kach",
+    "What time is it?"
+   ],
+   [
+    "Saat üç",
+    "",
+    "It's three o'clock"
+   ],
+   [
+    "Üç buçuk",
+    "bu-chuk",
+    "Half past three"
+   ],
+   [
+    "Saat kaçta?",
+    "",
+    "At what time?"
+   ],
+   [
+    "Açık / kapalı",
+    "a-chuhk / ka-pa-luh",
+    "open / closed"
+   ]
+  ],
+  "web": [],
+  "activity": {
+   "name": "Week 4 Quiz",
+   "slug": "quiz.html?id=W4"
+  },
+  "mission": "Ask a shop what time it closes.",
+  "live": true
+ },
+ {
+  "n": 17,
+  "week": 5,
+  "title": "I am / you are",
+  "goal": "Say who and what you are: Ben yorgunum, Sen öğretmensin.",
+  "phrases": [
+   [
+    "Ben öğretmenim",
+    "",
+    "I am a teacher"
+   ],
+   [
+    "Sen yorgun musun?",
+    "",
+    "Are you tired?"
+   ],
+   [
+    "O evli",
+    "",
+    "She/he is married"
+   ],
+   [
+    "Biz hazırız",
+    "",
+    "We are ready"
+   ],
+   [
+    "Değilim",
+    "de-i-lim",
+    "I am not"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Language Transfer, tracks 23-26",
+    "url": "https://www.languagetransfer.org/turkish",
+    "what": "20 min"
+   }
+  ],
+  "activity": {
+   "name": "I am / you are builder",
+   "slug": "quiz.html?id=L17"
+  },
+  "mission": "Describe yourself in 5 sentences and record it.",
+  "live": false
+ },
+ {
+  "n": 18,
+  "week": 5,
+  "title": "Doing things now: -iyor",
+  "goal": "Say what you are doing right now.",
+  "phrases": [
+   [
+    "Geliyorum",
+    "ge-li-yo-rum",
+    "I'm coming"
+   ],
+   [
+    "Ne yapıyorsun?",
+    "",
+    "What are you doing?"
+   ],
+   [
+    "Çalışıyorum",
+    "",
+    "I'm working"
+   ],
+   [
+    "Anlıyorum / anlamıyorum",
+    "",
+    "I understand / I don't understand"
+   ],
+   [
+    "Türkçe konuşuyorum",
+    "",
+    "I speak Turkish"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Duolingo Turkish, present tense lessons",
+    "url": "https://www.duolingo.com/course/tr/en/Learn-Turkish",
+    "what": "10 min"
+   }
+  ],
+  "activity": {
+   "name": "Present tense flashcards",
+   "slug": "flashcards.html?set=iyor"
+  },
+  "mission": "Text a friend 3 sentences about what you're doing today.",
+  "live": false
+ },
+ {
+  "n": 19,
+  "week": 5,
+  "title": "Questions & 'no'",
+  "goal": "Ask yes/no questions with mi and say no politely.",
+  "phrases": [
+   [
+    "Kahve var mı?",
+    "",
+    "Is there coffee?"
+   ],
+   [
+    "İngilizce biliyor musunuz?",
+    "",
+    "Do you speak English?"
+   ],
+   [
+    "Hayır, istemiyorum",
+    "",
+    "No, I don't want it"
+   ],
+   [
+    "Kim? Ne? Nerede? Ne zaman? Neden?",
+    "",
+    "Who? What? Where? When? Why?"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Türkçe Öğreniyorum, questions module",
+    "url": "https://turkish.yasar.edu.tr/?l=en",
+    "what": "15 min"
+   }
+  ],
+  "activity": {
+   "name": "Question word quiz",
+   "slug": "quiz.html?id=L19"
+  },
+  "mission": "Ask 3 real questions to people around you today.",
+  "live": false
+ },
+ {
+  "n": 20,
+  "week": 5,
+  "title": "Family & people (LIVE with teacher)",
+  "goal": "Talk about family and the people in your life.",
+  "phrases": [
+   [
+    "anne / baba",
+    "",
+    "mother / father"
+   ],
+   [
+    "kardeş",
+    "kar-desh",
+    "sibling"
+   ],
+   [
+    "eş",
+    "esh",
+    "spouse"
+   ],
+   [
+    "çocuk",
+    "cho-juk",
+    "child"
+   ],
+   [
+    "arkadaş",
+    "ar-ka-dash",
+    "friend"
+   ],
+   [
+    "Kaç çocuğunuz var?",
+    "",
+    "How many children do you have?"
+   ]
+  ],
+  "web": [],
+  "activity": {
+   "name": "Week 5 Quiz",
+   "slug": "quiz.html?id=W5"
+  },
+  "mission": "Show a family photo to a colleague and describe it in Turkish.",
+  "live": true
+ },
+ {
+  "n": 21,
+  "week": 6,
+  "title": "Small talk at work",
+  "goal": "Handle greetings, coffee chat and simple work requests.",
+  "phrases": [
+   [
+    "Kolay gelsin",
+    "ko-lay gel-sin",
+    "May it be easy (said to someone working)"
+   ],
+   [
+    "Toplantı",
+    "",
+    "meeting"
+   ],
+   [
+    "Bir dakika",
+    "",
+    "one minute"
+   ],
+   [
+    "Yardım eder misiniz?",
+    "",
+    "Can you help me?"
+   ],
+   [
+    "Geçmiş olsun",
+    "gech-mish ol-sun",
+    "Get well soon / sorry for your trouble"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Easy Turkish (YouTube street interviews)",
+    "url": "https://www.youtube.com/@EasyTurkish",
+    "what": "Watch 1 episode with English subtitles"
+   }
+  ],
+  "activity": {
+   "name": "Workplace phrases flashcards",
+   "slug": "flashcards.html?set=work"
+  },
+  "mission": "Say 'Kolay gelsin' to 3 people at work.",
+  "live": false
+ },
+ {
+  "n": 22,
+  "week": 6,
+  "title": "Phone calls & appointments",
+  "goal": "Make an appointment and handle a short phone call.",
+  "phrases": [
+   [
+    "Alo?",
+    "",
+    "Hello? (phone)"
+   ],
+   [
+    "Randevu almak istiyorum",
+    "ran-de-vu",
+    "I'd like an appointment"
+   ],
+   [
+    "Tekrar eder misiniz?",
+    "",
+    "Could you repeat?"
+   ],
+   [
+    "Numaranız ne?",
+    "",
+    "What's your number?"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Türkçe Öğreniyorum, phone dialogue module",
+    "url": "https://turkish.yasar.edu.tr/?l=en",
+    "what": "Drama video"
+   }
+  ],
+  "activity": {
+   "name": "Appointment role-play quiz",
+   "slug": "quiz.html?id=L22"
+  },
+  "mission": "Call a hairdresser, clinic or restaurant and ask for an appointment or table.",
+  "live": false
+ },
+ {
+  "n": 23,
+  "week": 6,
+  "title": "Pharmacy & doctor",
+  "goal": "Explain symptoms and buy medicine.",
+  "phrases": [
+   [
+    "Eczane",
+    "ej-za-ne",
+    "pharmacy"
+   ],
+   [
+    "Başım ağrıyor",
+    "ba-shuhm a-ruh-yor",
+    "I have a headache"
+   ],
+   [
+    "Ateşim var",
+    "a-te-shim",
+    "I have a fever"
+   ],
+   [
+    "Hastayım",
+    "",
+    "I'm ill"
+   ],
+   [
+    "Doktor",
+    "",
+    ""
+   ],
+   [
+    "Nöbetçi eczane",
+    "nö-bet-chi",
+    "on-duty (night) pharmacy"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Duolingo Turkish, health lessons",
+    "url": "https://www.duolingo.com/course/tr/en/Learn-Turkish",
+    "what": "10 min"
+   }
+  ],
+  "activity": {
+   "name": "Body & symptoms flashcards",
+   "slug": "flashcards.html?set=health"
+  },
+  "mission": "Find your nearest pharmacy and the nöbetçi eczane list for your area.",
+  "live": false
+ },
+ {
+  "n": 24,
+  "week": 6,
+  "title": "Emergencies (LIVE with teacher)",
+  "goal": "Get help fast in an emergency.",
+  "phrases": [
+   [
+    "İmdat!",
+    "im-dat",
+    "Help!"
+   ],
+   [
+    "112",
+    "",
+    "Emergency number (ambulance, police, fire)"
+   ],
+   [
+    "Polis",
+    "",
+    ""
+   ],
+   [
+    "Ambulans çağırın!",
+    "cha-uh-ruhn",
+    "Call an ambulance!"
+   ],
+   [
+    "Kayboldum",
+    "kay-bol-dum",
+    "I'm lost"
+   ],
+   [
+    "Adresim ...",
+    "",
+    "My address is ..."
+   ]
+  ],
+  "web": [],
+  "activity": {
+   "name": "Week 6 Quiz",
+   "slug": "quiz.html?id=W6"
+  },
+  "mission": "Learn your home address by heart in Turkish, the way you'd say it to 112.",
+  "live": true
+ },
+ {
+  "n": 25,
+  "week": 7,
+  "title": "Home & landlord",
+  "goal": "Talk about the flat, repairs and bills.",
+  "phrases": [
+   [
+    "Ev sahibi",
+    "",
+    "landlord"
+   ],
+   [
+    "Kira",
+    "",
+    "rent"
+   ],
+   [
+    "Bozuk",
+    "",
+    "broken"
+   ],
+   [
+    "Su / elektrik / doğalgaz",
+    "",
+    "water / electricity / gas"
+   ],
+   [
+    "Fatura",
+    "",
+    "bill"
+   ],
+   [
+    "Musluk akıyor",
+    "",
+    "The tap is leaking"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Language Transfer, tracks 27-30",
+    "url": "https://www.languagetransfer.org/turkish",
+    "what": "20 min"
+   }
+  ],
+  "activity": {
+   "name": "Home phrases flashcards",
+   "slug": "flashcards.html?set=home"
+  },
+  "mission": "Write a short WhatsApp to your landlord (or practise one) in Turkish.",
+  "live": false
+ },
+ {
+  "n": 26,
+  "week": 7,
+  "title": "Bank, post & paperwork",
+  "goal": "Handle the bank, PTT post office and residence-permit offices.",
+  "phrases": [
+   [
+    "Banka / PTT",
+    "",
+    "bank / post office"
+   ],
+   [
+    "Hesap açmak",
+    "",
+    "to open an account"
+   ],
+   [
+    "İkamet izni",
+    "i-ka-met iz-ni",
+    "residence permit"
+   ],
+   [
+    "Pasaport",
+    "",
+    ""
+   ],
+   [
+    "Sıra numarası",
+    "",
+    "queue number"
+   ],
+   [
+    "İmza",
+    "",
+    "signature"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Türkçe Öğreniyorum, services module",
+    "url": "https://turkish.yasar.edu.tr/?l=en",
+    "what": "15 min"
+   }
+  ],
+  "activity": {
+   "name": "Paperwork words quiz",
+   "slug": "quiz.html?id=L26"
+  },
+  "mission": "Take a queue ticket and follow the screen numbers in Turkish.",
+  "live": false
+ },
+ {
+  "n": 27,
+  "week": 7,
+  "title": "Weather & feelings",
+  "goal": "Talk about the weather and how you feel.",
+  "phrases": [
+   [
+    "Hava nasıl?",
+    "",
+    "How's the weather?"
+   ],
+   [
+    "Sıcak / soğuk",
+    "sı-jak / so-uk",
+    "hot / cold"
+   ],
+   [
+    "Yağmur yağıyor",
+    "ya-mur ya-uh-yor",
+    "It's raining"
+   ],
+   [
+    "Mutluyum / üzgünüm",
+    "",
+    "I'm happy / I'm sad"
+   ],
+   [
+    "Açım / susadım",
+    "a-chuhm / su-sa-duhm",
+    "I'm hungry / thirsty"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Duolingo Turkish",
+    "url": "https://www.duolingo.com/course/tr/en/Learn-Turkish",
+    "what": "10 min"
+   }
+  ],
+  "activity": {
+   "name": "Weather & feelings flashcards",
+   "slug": "flashcards.html?set=weather"
+  },
+  "mission": "Start a conversation with 'Hava çok güzel, değil mi?'",
+  "live": false
+ },
+ {
+  "n": 28,
+  "week": 7,
+  "title": "Talking about yesterday (LIVE with teacher)",
+  "goal": "Say what you did with the past tense -di.",
+  "phrases": [
+   [
+    "Geldim",
+    "",
+    "I came"
+   ],
+   [
+    "Gittim",
+    "",
+    "I went"
+   ],
+   [
+    "Yedim / içtim",
+    "",
+    "I ate / I drank"
+   ],
+   [
+    "Dün ne yaptın?",
+    "",
+    "What did you do yesterday?"
+   ],
+   [
+    "Aldım",
+    "",
+    "I bought"
+   ]
+  ],
+  "web": [],
+  "activity": {
+   "name": "Week 7 Quiz",
+   "slug": "quiz.html?id=W7"
+  },
+  "mission": "Tell your teacher about your weekend in 5 Turkish sentences.",
+  "live": true
+ },
+ {
+  "n": 29,
+  "week": 8,
+  "title": "Mission: full restaurant visit",
+  "goal": "Do a whole restaurant visit in Turkish, from table to bill.",
+  "phrases": [
+   [
+    "Kaç kişisiniz?",
+    "",
+    "How many people? (waiter)"
+   ],
+   [
+    "İki kişiyiz",
+    "",
+    "We are two"
+   ],
+   [
+    "Ne tavsiye edersiniz?",
+    "",
+    "What do you recommend?"
+   ],
+   [
+    "Çok lezzetliydi",
+    "",
+    "It was delicious"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Easy Turkish, a food episode",
+    "url": "https://www.youtube.com/@EasyTurkish",
+    "what": "Watch with Turkish subtitles"
+   }
+  ],
+  "activity": {
+   "name": "Restaurant mission checklist",
+   "slug": "quiz.html?id=L29"
+  },
+  "mission": "Go to a lokanta and do the whole visit in Turkish.",
+  "live": false
+ },
+ {
+  "n": 30,
+  "week": 8,
+  "title": "Mission: market bargaining",
+  "goal": "Compare, choose and bargain politely.",
+  "phrases": [
+   [
+    "Biraz indirim yapar mısınız?",
+    "",
+    "Can you give a small discount?"
+   ],
+   [
+    "Bu daha ucuz",
+    "",
+    "This is cheaper"
+   ],
+   [
+    "Başka renk var mı?",
+    "",
+    "Is there another colour?"
+   ],
+   [
+    "Sadece bakıyorum",
+    "sa-de-je",
+    "I'm just looking"
+   ]
+  ],
+  "web": [],
+  "activity": {
+   "name": "Market mission checklist",
+   "slug": "quiz.html?id=L30"
+  },
+  "mission": "Buy something at a bazaar and ask for a discount.",
+  "live": false
+ },
+ {
+  "n": 31,
+  "week": 8,
+  "title": "Plans & the future",
+  "goal": "Talk about plans with -ecek / -acak.",
+  "phrases": [
+   [
+    "Yarın geleceğim",
+    "ge-le-je-im",
+    "I will come tomorrow"
+   ],
+   [
+    "Ne yapacaksın?",
+    "",
+    "What will you do?"
+   ],
+   [
+    "Hafta sonu",
+    "",
+    "weekend"
+   ],
+   [
+    "Belki",
+    "",
+    "maybe"
+   ]
+  ],
+  "web": [
+   {
+    "name": "Language Transfer, remaining tracks",
+    "url": "https://www.languagetransfer.org/turkish",
+    "what": "20 min"
+   }
+  ],
+  "activity": {
+   "name": "Future tense quiz",
+   "slug": "quiz.html?id=L31"
+  },
+  "mission": "Tell a colleague your weekend plans in Turkish.",
+  "live": false
+ },
+ {
+  "n": 32,
+  "week": 8,
+  "title": "Final survival test (LIVE with teacher)",
+  "goal": "Show you can handle everyday life in Turkish.",
+  "phrases": [],
+  "web": [],
+  "activity": {
+   "name": "Final Survival Test",
+   "slug": "quiz.html?id=FINAL"
+  },
+  "mission": "Live role-play with your teacher: shop, directions, doctor, phone call.",
+  "live": true
+ }
+]

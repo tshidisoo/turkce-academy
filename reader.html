@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/style.css"><script src="assets/config.js"></script><script src="assets/app.js"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Reader</title></head><body><main>
+<h1>📖 Read it out loud</h1><p>Read the word out loud <b>first</b>, then tap 🔊 to check. Be honest with yourself!</p>
+<div class="card"><div class="progress"><i id="bar" style="width:0"></i></div><p class="big" id="w"></p><p id="m" style="text-align:center"></p>
+<p class="row" style="justify-content:center"><button id="hear">🔊 Check</button><button id="got" class="secondary" disabled>✔ I said it right</button><button id="miss" class="secondary" disabled>✘ Not quite</button></p><div id="st"></div></div>
+<script>
+App.header('Reader');
+const W=[['merhaba','hello'],['teşekkürler','thanks'],['çay','tea'],['şeker','sugar'],['güle güle','bye'],['hoşça kal','bye (leaving)'],['evet','yes'],['hayır','no'],['tamam','okay'],['ekmek','bread'],['otobüs','bus'],['eczane','pharmacy'],['dolmuş','shared minibus'],['ılık','lukewarm'],['öğretmen','teacher'],['soğuk','cold'],['köprü','bridge'],['çiçek','flower'],['ağaç','tree'],['peynir','cheese']];
+let qs=App.shuffle(W).slice(0,12),i=0,score=0,misses=[];
+function show(){document.getElementById('bar').style.width=(i/qs.length*100)+'%';if(i>=qs.length)return finish();
+ document.getElementById('w').textContent=qs[i][0];document.getElementById('m').textContent='';['got','miss'].forEach(id=>document.getElementById(id).disabled=true);}
+document.getElementById('hear').onclick=()=>{App.say(qs[i][0]);document.getElementById('m').textContent='= '+qs[i][1];['got','miss'].forEach(id=>document.getElementById(id).disabled=false);};
+document.getElementById('got').onclick=()=>{score++;i++;show();};document.getElementById('miss').onclick=()=>{misses.push(qs[i][0]);i++;show();};
+async function finish(){document.getElementById('w').textContent=`${score}/${qs.length}`;const s=document.getElementById('st');s.className='status info';s.textContent='Sending…';
+ App.status(s,await App.report('Read it out loud',{score,total:qs.length,words_to_practise:misses.join(', ')}));}
+show();
+</script></main></body></html>

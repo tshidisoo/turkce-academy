@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/style.css"><script src="assets/config.js"></script><script src="assets/app.js"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Vowel harmony</title></head><body><main>
+<h1>🎵 Vowel Harmony Sorter</h1><p>Look at the <b>last vowel</b> of the word. <b>e i ö ü</b> → <b>-ler</b>. <b>a ı o u</b> → <b>-lar</b>.</p>
+<div class="card"><div class="progress"><i id="bar" style="width:0"></i></div><p class="big" id="w"></p><p id="m" style="text-align:center"></p>
+<p class="row" style="justify-content:center"><button id="ler">+ ler</button><button id="lar">+ lar</button></p><div id="st"></div></div>
+<script>
+App.header('Vowel harmony');
+const W=[['ev','house'],['kitap','book'],['elma','apple'],['öğrenci','student'],['kapı','door'],['göz','eye'],['otobüs','bus'],['okul','school'],['gün','day'],['araba','car'],['çocuk','child'],['şehir','city'],['kız','girl'],['köy','village'],['masa','table'],['simit','sesame bagel']];
+const qs=App.shuffle(W).slice(0,12);let i=0,score=0;
+const last=w=>[...w].reverse().find(c=>'aeıioöuü'.includes(c));
+function show(){document.getElementById('bar').style.width=(i/qs.length*100)+'%';if(i>=qs.length)return finish();document.getElementById('w').textContent=qs[i][0]+' + ?';document.getElementById('m').textContent=qs[i][1];}
+function pick(s){const w=qs[i][0],right='eiöü'.includes(last(w))?'ler':'lar',ok=s===right;if(ok)score++;
+ const pl=w+right;App.say(pl);document.getElementById('w').textContent=pl;document.getElementById('m').innerHTML=ok?'✔ Doğru!':`✘ last vowel is <b>${last(w)}</b>, so <b>-${right}</b>`;i++;setTimeout(show,ok?1100:2400);}
+document.getElementById('ler').onclick=()=>pick('ler');document.getElementById('lar').onclick=()=>pick('lar');
+async function finish(){document.getElementById('w').textContent=`${score}/${qs.length}`;document.getElementById('m').textContent='';const s=document.getElementById('st');s.className='status info';s.textContent='Sending…';
+ App.status(s,await App.report('Vowel Harmony Sorter',{score,total:qs.length}));}
+show();
+</script></main></body></html>
