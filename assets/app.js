@@ -20,11 +20,12 @@ const App = {
     const log = this.log(); log.push(entry); localStorage.setItem('progress', JSON.stringify(log));
     const subject = `[Progress] ${entry.student} · L${entry.lesson ?? '-'} · ${activity}` +
       (fields.score !== undefined ? ` · ${fields.score}/${fields.total}` : '');
-    if (!window.FORMSPREE_ID || window.FORMSPREE_ID === 'YOUR_FORM_ID') {
+    const bank = Q.get('bank'), formId = bank ? (window.FORMSPREE_BANK_IDS || {})[bank] : window.FORMSPREE_ID;
+    if (!formId || formId === 'YOUR_FORM_ID') {
       return { ok: false, msg: 'Saved on this device (teacher email not set up yet).' };
     }
     try {
-      const r = await fetch(`https://formspree.io/f/${window.FORMSPREE_ID}`, {
+      const r = await fetch(`https://formspree.io/f/${formId}`, {
         method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({ _subject: subject, ...entry })
       });
