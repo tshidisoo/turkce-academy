@@ -1,17 +1,17 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="assets/style.css?v=5"><script src="assets/config.js"></script><script src="assets/app.js?v=4"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Reader</title></head><body><main>
+<link rel="stylesheet" href="assets/style.css?v=8"><script src="assets/config.js"></script><script src="assets/app.js?v=6"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Reader</title></head><body><main>
 <div class="hero"><div class="icon">📖</div><div><div class="eyebrow">Practice</div><h1>Read it out loud</h1></div></div><p>Say the word out loud <b>first</b>, then tap <b>Check</b> to hear Emel say it. Be honest with yourself!</p>
-<div class="card"><div class="progress"><i id="bar" style="width:0"></i></div><p class="big" id="w" style="margin-top:1.4rem"></p><p id="m" class="hint"></p>
+<div class="card"><div class="progress"><i id="bar" style="width:0"></i></div><div class="pic" id="pic" aria-hidden="true"></div><p class="big" id="w" style="margin-top:.4rem"></p><p id="m" class="hint"></p>
 <p class="row center" style="margin-top:1rem"><button id="hear">🔊 Check</button><button id="got" class="secondary" disabled>✔ I said it right</button><button id="miss" class="secondary" disabled>✘ Not quite</button></p><div id="st"></div></div>
 <script>
 App.header('Reader');
 const W=[['merhaba','hello'],['teşekkürler','thanks'],['çay','tea'],['şeker','sugar'],['güle güle','bye'],['hoşça kal','bye (leaving)'],['evet','yes'],['hayır','no'],['tamam','okay'],['ekmek','bread'],['otobüs','bus'],['eczane','pharmacy'],['dolmuş','shared minibus'],['ılık','lukewarm'],['öğretmen','teacher'],['soğuk','cold'],['köprü','bridge'],['çiçek','flower'],['ağaç','tree'],['peynir','cheese']];
 let qs=App.shuffle(W).slice(0,12),i=0,score=0,misses=[];
 function show(){document.getElementById('bar').style.width=(i/qs.length*100)+'%';if(i>=qs.length)return finish();
- document.getElementById('w').textContent=qs[i][0];document.getElementById('m').textContent='';['got','miss'].forEach(id=>document.getElementById(id).disabled=true);}
+ document.getElementById('w').textContent=qs[i][0];document.getElementById('pic').textContent=App.pic(qs[i][0]);document.getElementById('m').textContent='';['got','miss'].forEach(id=>document.getElementById(id).disabled=true);}
 document.getElementById('hear').onclick=()=>{App.say(qs[i][0]);document.getElementById('m').textContent='= '+qs[i][1];['got','miss'].forEach(id=>document.getElementById(id).disabled=false);};
 document.getElementById('got').onclick=()=>{score++;i++;show();};document.getElementById('miss').onclick=()=>{misses.push(qs[i][0]);i++;show();};
-async function finish(){document.getElementById('w').textContent=`${score}/${qs.length}`;const s=document.getElementById('st');s.className='status info';s.textContent='Sending…';
+async function finish(){document.getElementById('w').textContent=`${score}/${qs.length}`;document.getElementById('pic').textContent=score/qs.length>=.8?'🎉':'💪';const s=document.getElementById('st');s.className='status info';s.textContent='Sending…';
  App.status(s,await App.report('Read it out loud',{score,total:qs.length,words_to_practise:misses.join(', ')}));}
 show();
 </script></main></body></html>

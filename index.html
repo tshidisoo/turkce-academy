@@ -1,10 +1,13 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="assets/style.css?v=5"><script src="assets/config.js"></script><script src="assets/app.js?v=4"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Türkçe course</title></head><body><main>
+<link rel="stylesheet" href="assets/style.css?v=8"><script src="assets/config.js"></script><script src="assets/app.js?v=6"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Türkçe course</title></head><body><main>
 <section class="welcome">
+ <div>
  <div class="eyebrow" style="color:var(--gold)">Hoş geldiniz · Welcome</div>
  <h1>Türkçe for Everyday Life</h1>
  <p>32 short lessons from the alphabet to real life in Türkiye. Your lesson pages are in Notion; the activities and quizzes live here.</p>
  <div class="stats"><div class="ring" id="ring"><span id="pct">0%</span></div><div><b id="sum" style="font-size:1.05rem"></b><p id="next" style="margin:.2rem 0 0"></p></div></div>
+ </div>
+ <img class="art" src="assets/istanbul.svg" alt="Istanbul at sunset with a mosque, Galata Tower and a ferry" width="400" height="260">
 </section>
 <div class="tools">
  <a class="tool" href="alphabet.html"><em>🔤</em>Alphabet board</a>
@@ -15,6 +18,7 @@
 <div id="weeks"></div>
 <script>
 App.header('Course');
+const BADGE=['🔤','👋','🛒','🚌','🙋','🏥','🏠','🎯'];
 const WEEKS=['Sounds & first words','Meeting people & numbers','Shopping & food','Getting around','Talking about yourself','Work, health & services','Home & paperwork','Real-life missions'];
 (async()=>{const ls=await App.lessons();const log=App.log();const done=new Set(log.filter(x=>x.activity==='Lesson complete').map(x=>x.lesson));
  const pct=Math.round(done.size/ls.length*100);document.getElementById('ring').style.setProperty('--p',pct);document.getElementById('pct').textContent=pct+'%';
@@ -22,7 +26,7 @@ const WEEKS=['Sounds & first words','Meeting people & numbers','Shopping & food'
  const nx=ls.find(l=>!done.has(l.n));document.getElementById('next').textContent=nx?`Next up: Lesson ${nx.n} · ${nx.title}`:'Tebrikler! You finished the course 🎉';
  const W=document.getElementById('weeks');
  for(let w=1;w<=8;w++){const wl=ls.filter(l=>l.week===w);const wd=wl.filter(l=>done.has(l.n)).length;
-  const sec=document.createElement('section');sec.className='week';sec.innerHTML=`<h2>Week ${w} · ${WEEKS[w-1]} <small>${wd}/${wl.length}</small></h2>`;
+  const sec=document.createElement('section');sec.className='week';sec.innerHTML=`<h2><span class="badge" aria-hidden="true">${BADGE[w-1]}</span>Week ${w} · ${WEEKS[w-1]} <small>${wd}/${wl.length}</small></h2>`;
   wl.forEach(l=>{const s=l.activity.slug,u=(s.includes('.html')?s:s+'.html')+(s.includes('?')?'&':'?')+'l='+l.n;
    const name=l.activity.name.replace(/\s*\(.*\)\s*$/,'');const isDone=done.has(l.n);
    const d=document.createElement('div');d.className='lesson'+(isDone?' is-done':'');

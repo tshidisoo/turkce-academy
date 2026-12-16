@@ -85,8 +85,16 @@ const App = {
   // Tap-to-choose chips that drive a hidden <select> (keeps the old form values).
   chips(chipsId, selectId) {
     const box = document.getElementById(chipsId), sel = document.getElementById(selectId);
-    [...box.children].forEach((b, k) => b.onclick = () => { [...box.children].forEach(x => x.classList.remove('on')); b.classList.add('on'); sel.selectedIndex = k; });
+    box.setAttribute('role', 'group');
+    const mark = () => [...box.children].forEach(x => x.setAttribute('aria-pressed', x.classList.contains('on')));
+    [...box.children].forEach((b, k) => b.onclick = () => { [...box.children].forEach(x => x.classList.remove('on')); b.classList.add('on'); sel.selectedIndex = k; mark(); });
+    mark();
     const on = [...box.children].findIndex(b => b.classList.contains('on')); if (on >= 0) sel.selectedIndex = on;
   },
+  // Pictures for words, so learners link the Turkish word to the thing, not to English.
+  PICS: {araba:'🚗',arabalar:'🚗🚙',balık:'🐟',cami:'🕌',çay:'🍵',dolmuş:'🚐',ev:'🏠',evler:'🏘️',fırın:'🥖',göz:'👁️',gözler:'👀',dağ:'⛰️',hastane:'🏥',ılık:'🌡️',iş:'💼',jeton:'🪙',kahve:'☕',limon:'🍋',market:'🛒',nane:'🌿',otobüs:'🚌',otobüsler:'🚌🚌',öğle:'🕛',para:'💵',resim:'🖼️',su:'💧',şeker:'🍬',taksi:'🚕',uçak:'✈️',üzüm:'🍇',vapur:'⛴️',yol:'🛣️',zaman:'⏰',
+    merhaba:'👋',teşekkürler:'🙏','güle güle':'👋','hoşça kal':'🚶',evet:'👍',hayır:'👎',tamam:'👌',ekmek:'🍞',eczane:'💊',öğretmen:'🧑‍🏫',soğuk:'🥶',köprü:'🌉',çiçek:'🌷',ağaç:'🌳',peynir:'🧀',
+    kitap:'📕',kitaplar:'📚',elma:'🍎',elmalar:'🍎🍏',öğrenci:'🧑‍🎓',öğrenciler:'🧑‍🎓🧑‍🎓',kapı:'🚪',kapılar:'🚪🚪',okul:'🏫',okullar:'🏫🏫',gün:'☀️',günler:'📅',çocuk:'🧒',çocuklar:'👧🧒',şehir:'🏙️',şehirler:'🏙️🌆',kız:'👧',kızlar:'👧👧',köy:'🏡',köyler:'🏡🏡',masa:'🪑',masalar:'🪑🪑',simit:'🥯',simitler:'🥯🥯'},
+  pic(w) { return this.PICS[String(w).toLocaleLowerCase('tr').trim()] || ''; },
   status(el, res) { el.textContent = res.msg; el.className = 'status ' + (res.ok ? 'ok' : 'info'); }
 };

@@ -1,18 +1,18 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="assets/style.css?v=5"><script src="assets/config.js"></script><script src="assets/app.js?v=4"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Vowel harmony</title></head><body><main>
-<div class="hero"><div class="icon">🎵</div><div><div class="eyebrow">Practice</div><h1>Vowel Harmony Sorter</h1></div></div><p>Look at the <b>last vowel</b> of the word, then pick the plural ending.</p><div class="row" style="margin:.6rem 0"><span class="pill" style="background:var(--teal-soft);color:var(--teal);font-size:.85rem">e i ö ü → -ler</span><span class="pill" style="background:var(--red-soft);color:var(--red);font-size:.85rem">a ı o u → -lar</span></div>
-<div class="card"><div class="progress"><i id="bar" style="width:0"></i></div><p class="big" id="w" style="margin-top:1.4rem"></p><p id="m" class="hint"></p>
+<link rel="stylesheet" href="assets/style.css?v=8"><script src="assets/config.js"></script><script src="assets/app.js?v=6"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Vowel harmony</title></head><body><main>
+<div class="hero"><div class="icon">🎵</div><div><div class="eyebrow">Practice</div><h1>Vowel Harmony Sorter</h1></div></div><p>Look at the <b>last vowel</b> of the word, then pick the plural ending.</p><div class="row" style="margin:.6rem 0"><span class="pill tealp">e i ö ü → -ler</span><span class="pill redp">a ı o u → -lar</span></div>
+<div class="card"><div class="progress"><i id="bar" style="width:0"></i></div><div class="pic" id="pic" aria-hidden="true"></div><p class="big" id="w" style="margin-top:.4rem"></p><p id="m" class="hint"></p>
 <p class="row center" style="margin-top:1rem"><button id="ler" class="btn teal" style="min-width:120px">+ ler</button><button id="lar" style="min-width:120px">+ lar</button></p><div id="st"></div></div>
 <script>
 App.header('Vowel harmony');
 const W=[['ev','house'],['kitap','book'],['elma','apple'],['öğrenci','student'],['kapı','door'],['göz','eye'],['otobüs','bus'],['okul','school'],['gün','day'],['araba','car'],['çocuk','child'],['şehir','city'],['kız','girl'],['köy','village'],['masa','table'],['simit','sesame bagel']];
 const qs=App.shuffle(W).slice(0,12);let i=0,score=0;
 const last=w=>[...w].reverse().find(c=>'aeıioöuü'.includes(c));
-function show(){document.getElementById('bar').style.width=(i/qs.length*100)+'%';if(i>=qs.length)return finish();document.getElementById('w').textContent=qs[i][0]+' + ?';document.getElementById('m').textContent=qs[i][1];}
+function show(){document.getElementById('bar').style.width=(i/qs.length*100)+'%';if(i>=qs.length)return finish();document.getElementById('w').textContent=qs[i][0]+' + ?';document.getElementById('pic').textContent=App.pic(qs[i][0]);document.getElementById('m').textContent=qs[i][1];}
 function pick(s){const w=qs[i][0],right='eiöü'.includes(last(w))?'ler':'lar',ok=s===right;if(ok)score++;
- const pl=w+right;App.say(pl);document.getElementById('w').textContent=pl;document.getElementById('m').innerHTML=ok?'✔ Doğru!':`✘ last vowel is <b>${last(w)}</b>, so <b>-${right}</b>`;i++;setTimeout(show,ok?1100:2400);}
+ const pl=w+right;App.say(pl);document.getElementById('pic').textContent=App.pic(pl);document.getElementById('w').textContent=pl;document.getElementById('m').innerHTML=ok?'✔ Doğru!':`✘ last vowel is <b>${last(w)}</b>, so <b>-${right}</b>`;i++;setTimeout(show,ok?1100:2400);}
 document.getElementById('ler').onclick=()=>pick('ler');document.getElementById('lar').onclick=()=>pick('lar');
-async function finish(){document.getElementById('w').textContent=`${score}/${qs.length}`;document.getElementById('m').textContent='';const s=document.getElementById('st');s.className='status info';s.textContent='Sending…';
+async function finish(){document.getElementById('w').textContent=`${score}/${qs.length}`;document.getElementById('pic').textContent=score/qs.length>=.8?'🎉':'💪';document.getElementById('m').textContent='';const s=document.getElementById('st');s.className='status info';s.textContent='Sending…';
  App.status(s,await App.report('Vowel Harmony Sorter',{score,total:qs.length}));}
 show();
 </script></main></body></html>

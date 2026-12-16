@@ -1,9 +1,9 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="assets/style.css?v=5"><script src="assets/config.js"></script><script src="assets/app.js?v=4"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Web activity</title></head><body><main>
+<link rel="stylesheet" href="assets/style.css?v=8"><script src="assets/config.js"></script><script src="assets/app.js?v=6"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Web activity</title></head><body><main>
 <div class="hero"><div class="icon">🌍</div><div><div class="eyebrow">Free resource</div><h1 id="t">Web activity</h1></div></div><div class="card"><div class="eyebrow" style="color:var(--teal)">Step 1</div><p id="what" style="font-weight:700"></p>
 <p class="row"><a class="btn teal" id="open" target="_blank" rel="noopener">Open it ↗</a></p></div>
 <div class="card"><div class="eyebrow" style="color:var(--teal)">Step 2 · when you're back</div>
-<label style="margin-top:.4rem">How did it go?</label><div class="chips" id="feelChips"><button type="button">😀 Easy</button><button type="button" class="on">🙂 OK</button><button type="button">😕 Hard</button></div><select id="feel" hidden><option>😀 Easy</option><option selected>🙂 OK</option><option>😕 Hard</option></select>
+<label style="margin-top:.4rem" id="feelL">How did it go?</label><div class="chips" id="feelChips" aria-labelledby="feelL"><button type="button">😀 Easy</button><button type="button" class="on">🙂 OK</button><button type="button">😕 Hard</button></div><select id="feel" hidden><option>😀 Easy</option><option selected>🙂 OK</option><option>😕 Hard</option></select>
 <p class="row" style="margin-top:1.2rem"><button id="done">✅ I finished this</button></p><div id="st"></div></div>
 <script>
 App.header('Web activity');
