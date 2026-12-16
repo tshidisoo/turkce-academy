@@ -69,7 +69,10 @@ const App = {
     const other = !!Q.get('bank');
     document.title = title + (other ? '' : ' · Türkçe');
     const h = document.createElement('header');
-    h.innerHTML = `${other ? '<span>🎓 Lesson quiz</span>' : '<a href="index.html">🇹🇷 Türkçe</a>'}<span>${this.lesson ? 'Lesson ' + this.lesson : ''}</span><span class="who">👤 ${this.student()}</span>`;
+    const brand = other
+      ? `<span class="brand"><span class="mark alt">🎓</span>${window.COURSE && window.COURSE !== 'Türkçe for Everyday Life' ? window.COURSE : 'Lesson quiz'}</span>`
+      : '<a class="brand" href="index.html" title="All lessons"><span class="mark">Tü</span>Türkçe Academy</a>';
+    h.innerHTML = `${brand}${this.lesson ? `<span class="crumb">Lesson ${this.lesson}</span>` : ''}<span class="who"><i>👤</i>${this.student()}</span>`;
     document.body.prepend(h);
     if (other || !('speechSynthesis' in window)) return;
     this.initVoice(); this.loadClips();
@@ -78,6 +81,12 @@ const App = {
       n.textContent = 'Tip: no Turkish voice found on this device. Sound may use an English accent. On a phone it usually works; on Windows add Turkish in Settings › Time & language › Speech.';
       document.querySelector('main')?.prepend(n);
     } }, 1500);
+  },
+  // Tap-to-choose chips that drive a hidden <select> (keeps the old form values).
+  chips(chipsId, selectId) {
+    const box = document.getElementById(chipsId), sel = document.getElementById(selectId);
+    [...box.children].forEach((b, k) => b.onclick = () => { [...box.children].forEach(x => x.classList.remove('on')); b.classList.add('on'); sel.selectedIndex = k; });
+    const on = [...box.children].findIndex(b => b.classList.contains('on')); if (on >= 0) sel.selectedIndex = on;
   },
   status(el, res) { el.textContent = res.msg; el.className = 'status ' + (res.ok ? 'ok' : 'info'); }
 };

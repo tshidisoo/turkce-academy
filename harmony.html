@@ -1,8 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="assets/style.css?v=2"><script src="assets/config.js"></script><script src="assets/app.js?v=3"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Vowel harmony</title></head><body><main>
-<h1>🎵 Vowel Harmony Sorter</h1><p>Look at the <b>last vowel</b> of the word. <b>e i ö ü</b> → <b>-ler</b>. <b>a ı o u</b> → <b>-lar</b>.</p>
-<div class="card"><div class="progress"><i id="bar" style="width:0"></i></div><p class="big" id="w"></p><p id="m" style="text-align:center"></p>
-<p class="row" style="justify-content:center"><button id="ler">+ ler</button><button id="lar">+ lar</button></p><div id="st"></div></div>
+<link rel="stylesheet" href="assets/style.css?v=5"><script src="assets/config.js"></script><script src="assets/app.js?v=4"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Vowel harmony</title></head><body><main>
+<div class="hero"><div class="icon">🎵</div><div><div class="eyebrow">Practice</div><h1>Vowel Harmony Sorter</h1></div></div><p>Look at the <b>last vowel</b> of the word, then pick the plural ending.</p><div class="row" style="margin:.6rem 0"><span class="pill" style="background:var(--teal-soft);color:var(--teal);font-size:.85rem">e i ö ü → -ler</span><span class="pill" style="background:var(--red-soft);color:var(--red);font-size:.85rem">a ı o u → -lar</span></div>
+<div class="card"><div class="progress"><i id="bar" style="width:0"></i></div><p class="big" id="w" style="margin-top:1.4rem"></p><p id="m" class="hint"></p>
+<p class="row center" style="margin-top:1rem"><button id="ler" class="btn teal" style="min-width:120px">+ ler</button><button id="lar" style="min-width:120px">+ lar</button></p><div id="st"></div></div>
 <script>
 App.header('Vowel harmony');
 const W=[['ev','house'],['kitap','book'],['elma','apple'],['öğrenci','student'],['kapı','door'],['göz','eye'],['otobüs','bus'],['okul','school'],['gün','day'],['araba','car'],['çocuk','child'],['şehir','city'],['kız','girl'],['köy','village'],['masa','table'],['simit','sesame bagel']];

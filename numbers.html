@@ -1,27 +1,27 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="assets/style.css?v=2"><script src="assets/config.js"></script><script src="assets/app.js?v=3"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Numbers</title></head><body><main>
-<h1 id="t">🔢 Number Trainer</h1>
-<div class="card"><p id="ins"></p><div class="progress"><i id="bar" style="width:0"></i></div>
-<p class="row"><button id="play">🔊 Play</button><button class="secondary" id="slow">🐢 Slower</button><span id="qn"></span></p>
+<link rel="stylesheet" href="assets/style.css?v=5"><script src="assets/config.js"></script><script src="assets/app.js?v=4"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Numbers</title></head><body><main>
+<div class="hero"><div class="icon"><span id="ic">🔢</span></div><div><div class="eyebrow">Practice</div><h1 id="t">Number Trainer</h1></div></div>
+<p id="ins"></p><div class="card"><div class="progress"><i id="bar" style="width:0"></i></div><div class="qmeta"><span>Listen</span><span id="qn"></span></div>
+<p class="row center" style="margin:1.2rem 0"><button id="play">🔊 Play</button><button class="secondary" id="slow">🐢 Slower</button></p>
 <div id="ans"></div><div id="fb"></div></div>
-<details class="card"><summary>📖 Number words</summary><p id="ref"></p></details>
+<details class="card"><summary>📖 Cheat sheet: number words</summary><p id="ref"></p></details>
 <script>
 App.header('Numbers');
 const U=['','bir','iki','üç','dört','beş','altı','yedi','sekiz','dokuz'],T=['','on','yirmi','otuz','kırk','elli','altmış','yetmiş','seksen','doksan'];
 function tr(n){if(n===0)return'sıfır';let s=[];const th=Math.floor(n/1000),h=Math.floor(n%1000/100),t=Math.floor(n%100/10),u=n%10;
  if(th)s.push(th===1?'bin':U[th]+' bin');if(h)s.push(h===1?'yüz':U[h]+' yüz');if(t)s.push(T[t]);if(u)s.push(U[u]);return s.join(' ');}
 const PRICE=App.lesson===7||Q.get('mode')==='price';
-document.getElementById('t').textContent=PRICE?'💰 Price Listening':'🔢 Number Trainer';
+document.getElementById('t').textContent=PRICE?'Price Listening':'Number Trainer';document.getElementById('ic').textContent=PRICE?'💰':'🔢';
 document.getElementById('ins').textContent=PRICE?'Listen to the price and tap the one you hear.':'Listen and type the number you hear (use digits).';
 document.getElementById('ref').textContent=[...Array(21).keys()].map(n=>n+' '+tr(n)).join(' · ')+' · 30 otuz · 40 kırk · 50 elli · 60 altmış · 70 yetmiş · 80 seksen · 90 doksan · 100 yüz · 1000 bin';
 const N=10;let qs=[],i=0,score=0,cur;
 for(let k=0;k<N;k++)qs.push(PRICE?Math.floor(Math.random()*990)+10:Math.floor(Math.random()*21));
 function speak(r){App.say(tr(cur)+(PRICE?' lira':''),r);}
 function next(){document.getElementById('bar').style.width=(i*10)+'%';document.getElementById('fb').innerHTML='';
- if(i>=N)return finish();cur=qs[i];document.getElementById('qn').textContent=`${i+1}/${N}`;const a=document.getElementById('ans');a.innerHTML='';
+ if(i>=N)return finish();cur=qs[i];document.getElementById('qn').textContent=`${i+1} / ${N}`;const a=document.getElementById('ans');a.innerHTML='';
  if(PRICE){const s=new Set([cur]);while(s.size<4){const d=[cur+10,cur-10,cur+1,cur+100,cur-100,parseInt(String(cur).split('').reverse().join(''))].filter(x=>x>0&&x<1000);s.add(d[Math.floor(Math.random()*d.length)]||Math.floor(Math.random()*990)+10);}
   const c=document.createElement('div');c.className='choices';App.shuffle([...s]).forEach(v=>{const b=document.createElement('button');b.textContent=v+' ₺';b.onclick=()=>check(v,b);c.append(b);});a.append(c);}
- else{a.innerHTML='<div class="row"><input id="inp" inputmode="numeric" style="max-width:140px"><button id="ok">Check</button></div>';
+ else{a.innerHTML='<div class="row center"><input id="inp" class="answer" inputmode="numeric" placeholder="?" aria-label="Number you heard"><button id="ok">Check</button></div>';
   const inp=document.getElementById('inp');document.getElementById('ok').onclick=()=>check(parseInt(inp.value));inp.onkeydown=e=>{if(e.key==='Enter')check(parseInt(inp.value));};inp.focus();}
  speak(.8);}
 function check(v,b){const ok=v===cur;if(ok)score++;if(b)b.className=ok?'right':'wrong';

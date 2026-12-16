@@ -1,13 +1,34 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="assets/style.css?v=2"><script src="assets/config.js"></script><script src="assets/app.js?v=3"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Türkçe course</title></head><body><main>
-<h1>🇹🇷 Türkçe for Everyday Life</h1><p>Your lessons, activities and progress. Lesson pages live in Notion; this site holds the clickable parts.</p>
-<div class="card"><b>My progress on this device</b><div class="progress" style="margin:.5rem 0"><i id="bar"></i></div><span id="sum"></span></div>
-<p class="row"><a class="btn" href="alphabet.html">🔤 Alphabet board</a><a class="btn" href="numbers.html">🔢 Numbers</a><a class="btn" href="numbers.html?mode=price">💰 Prices</a></p>
-<table id="tbl"><tr><th>#</th><th>Lesson</th><th>Activity</th><th>Done</th></tr></table>
+<link rel="stylesheet" href="assets/style.css?v=5"><script src="assets/config.js"></script><script src="assets/app.js?v=4"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Türkçe course</title></head><body><main>
+<section class="welcome">
+ <div class="eyebrow" style="color:var(--gold)">Hoş geldiniz · Welcome</div>
+ <h1>Türkçe for Everyday Life</h1>
+ <p>32 short lessons from the alphabet to real life in Türkiye. Your lesson pages are in Notion; the activities and quizzes live here.</p>
+ <div class="stats"><div class="ring" id="ring"><span id="pct">0%</span></div><div><b id="sum" style="font-size:1.05rem"></b><p id="next" style="margin:.2rem 0 0"></p></div></div>
+</section>
+<div class="tools">
+ <a class="tool" href="alphabet.html"><em>🔤</em>Alphabet board</a>
+ <a class="tool" href="numbers.html"><em>🔢</em>Number trainer</a>
+ <a class="tool" href="numbers.html?mode=price"><em>💰</em>Prices</a>
+ <a class="tool" href="quiz.html?id=FINAL"><em>🏁</em>Final test</a>
+</div>
+<div id="weeks"></div>
 <script>
 App.header('Course');
+const WEEKS=['Sounds & first words','Meeting people & numbers','Shopping & food','Getting around','Talking about yourself','Work, health & services','Home & paperwork','Real-life missions'];
 (async()=>{const ls=await App.lessons();const log=App.log();const done=new Set(log.filter(x=>x.activity==='Lesson complete').map(x=>x.lesson));
- document.getElementById('bar').style.width=(done.size/ls.length*100)+'%';document.getElementById('sum').textContent=`${done.size} of ${ls.length} lessons checked in · ${log.length} activities logged`;
- const t=document.getElementById('tbl');ls.forEach(l=>{const s=l.activity.slug,u=(s.includes('.html')?s:s+'.html')+(s.includes('?')?'&':'?')+'l='+l.n;
-  const r=t.insertRow();r.innerHTML=`<td>${l.n}</td><td>${l.title}${l.live?' 🧑‍🏫':''}</td><td><a href="${u}">${l.activity.name}</a></td><td>${done.has(l.n)?'<span class="done">✔</span>':`<a href="done.html?l=${l.n}">check in</a>`}</td>`;});})();
+ const pct=Math.round(done.size/ls.length*100);document.getElementById('ring').style.setProperty('--p',pct);document.getElementById('pct').textContent=pct+'%';
+ document.getElementById('sum').textContent=`${done.size} of ${ls.length} lessons done`;
+ const nx=ls.find(l=>!done.has(l.n));document.getElementById('next').textContent=nx?`Next up: Lesson ${nx.n} · ${nx.title}`:'Tebrikler! You finished the course 🎉';
+ const W=document.getElementById('weeks');
+ for(let w=1;w<=8;w++){const wl=ls.filter(l=>l.week===w);const wd=wl.filter(l=>done.has(l.n)).length;
+  const sec=document.createElement('section');sec.className='week';sec.innerHTML=`<h2>Week ${w} · ${WEEKS[w-1]} <small>${wd}/${wl.length}</small></h2>`;
+  wl.forEach(l=>{const s=l.activity.slug,u=(s.includes('.html')?s:s+'.html')+(s.includes('?')?'&':'?')+'l='+l.n;
+   const name=l.activity.name.replace(/\s*\(.*\)\s*$/,'');const isDone=done.has(l.n);
+   const d=document.createElement('div');d.className='lesson'+(isDone?' is-done':'');
+   d.innerHTML=`<div class="num">${isDone?'✓':l.n}</div><div class="body"><div class="title">${l.title.replace(/\s*\(LIVE with teacher\)/,'')}${l.live?'<span class="pill">Live</span>':''}</div><div class="act">Practice: <a href="${u}">${name}</a></div></div>`+
+    (isDone?'<span class="tick">Done</span>':`<a class="btn secondary go" href="done.html?l=${l.n}">Check in</a>`);
+   sec.append(d);});
+  W.append(sec);}
+})();
 </script></main></body></html>

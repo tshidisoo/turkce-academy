@@ -1,13 +1,14 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="assets/style.css?v=2"><script src="assets/config.js"></script><script src="assets/app.js?v=3"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Lesson check-in</title></head><body><main>
-<h1 id="t">Lesson check-in</h1><div class="card">
-<label>I can say this lesson's key phrases without looking</label><select id="conf"><option>5 · Yes, all of them</option><option>4 · Most</option><option selected>3 · About half</option><option>2 · A few</option><option>1 · Not yet</option></select>
-<p></p><label>Did you try the real-life mission?</label><select id="mission"><option>Yes, it went well</option><option>Yes, it was hard</option><option>Not yet</option></select>
-<p></p><label>Anything to ask your teacher? (optional)</label><textarea id="note" rows="3"></textarea>
+<link rel="stylesheet" href="assets/style.css?v=5"><script src="assets/config.js"></script><script src="assets/app.js?v=4"></script><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇹🇷</text></svg>"><title>Lesson check-in</title></head><body><main>
+<div class="hero"><div class="icon">✅</div><div><div class="eyebrow">Finish the lesson</div><h1 id="t">Lesson check-in</h1></div></div><div class="card">
+<label style="margin-top:0">I can say this lesson's key phrases without looking</label><div class="chips" id="confChips"><button type="button">5 · All</button><button type="button">4 · Most</button><button type="button" class="on">3 · Half</button><button type="button">2 · A few</button><button type="button">1 · Not yet</button></div><select id="conf" hidden><option>5 · Yes, all of them</option><option>4 · Most</option><option selected>3 · About half</option><option>2 · A few</option><option>1 · Not yet</option></select>
+<label>Did you try the real-life mission?</label><div class="chips" id="missionChips"><button type="button" class="on">Yes, it went well</button><button type="button">Yes, it was hard</button><button type="button">Not yet</button></div><select id="mission" hidden><option>Yes, it went well</option><option>Yes, it was hard</option><option>Not yet</option></select>
+<label>Anything to ask your teacher? <span style="color:var(--muted);font-weight:600">(optional)</span></label><textarea id="note" rows="3"></textarea>
 <p class="row" style="margin-top:.8rem"><button id="send">📨 I'm done with this lesson</button></p><div id="st"></div></div>
 <script>
 App.header('Lesson check-in');
-(async()=>{const d=await App.lessonData();document.getElementById('t').textContent=`Lesson ${d.n} check-in · ${d.title}`;
+App.chips('confChips','conf');App.chips('missionChips','mission');
+(async()=>{const d=await App.lessonData();document.getElementById('t').textContent=d.title;document.querySelector('.hero .eyebrow').textContent=`Lesson ${d.n} check-in`;
  document.getElementById('send').onclick=async e=>{e.target.disabled=true;
  App.status(document.getElementById('st'),await App.report('Lesson complete',{confidence:document.getElementById('conf').value,mission:document.getElementById('mission').value,note:document.getElementById('note').value}));};})();
 </script></main></body></html>
