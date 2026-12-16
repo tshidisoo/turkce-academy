@@ -31,15 +31,35 @@ const App = {
       return r.ok ? { ok: true, msg: 'Sent to your teacher ✔' } : { ok: false, msg: 'Saved, but sending failed. Try again later.' };
     } catch (e) { return { ok: false, msg: 'Saved, but you seem to be offline.' }; }
   },
-  // Turkish text-to-speech using the device's built-in voice.
+  // Turkish audio: recorded clips (Emel voice, assets/audio/) first; the device's own voice only as a fallback.
   voice: null,
+  clips: null,
   initVoice() {
     const pick = () => { this.voice = speechSynthesis.getVoices().find(v => /^tr/i.test(v.lang)) || null; };
     pick(); speechSynthesis.onvoiceschanged = pick;
   },
-  say(text, rate = 0.8) {
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
+  loadClips() {
+    if (!this._clipsP) this._clipsP = fetch('assets/audio/index.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(m => (this.clips = m));
+    return this._clipsP;
+  },
+  norm(t) { return String(t).replace(/\s*\(.*?\)\s*/g, ' ').replace(/\.\.\.|…/g, '').replace(/\s+/g, ' ').trim(); },
+  _audio: null,
+  async say(text, rate = 0.8) {
+    const m = await this.loadClips(), t = this.norm(text);
+    if (this._audio) { this._audio.pause(); this._audio.onended = null; }
+    if ('speechSynthesis' in window) speechSynthesis.cancel();
+    // Whole phrase recorded? Otherwise try word by word (numbers like "üç yüz kırk beş lira").
+    let files = m[t] ? [m[t]] : t.split(' ').map(w => m[w]);
+    if (files.length && files.every(Boolean)) {
+      const speed = rate < 0.75 ? 0.8 : 1;
+      const play = i => { if (i >= files.length) return; const a = new Audio('assets/audio/' + files[i]); a.playbackRate = speed; a.onended = () => play(i + 1); a.onerror = () => this._tts(t, rate); this._audio = a; a.play().catch(() => {}); };
+      return play(0);
+    }
+    this._tts(t, rate);
+  },
+  _tts(t, rate) {
+    if (!('speechSynthesis' in window)) return;
+    const u = new SpeechSynthesisUtterance(t);
     u.lang = 'tr-TR'; u.rate = rate; if (this.voice) u.voice = this.voice;
     speechSynthesis.speak(u);
   },
@@ -52,8 +72,8 @@ const App = {
     h.innerHTML = `${other ? '<span>🎓 Lesson quiz</span>' : '<a href="index.html">🇹🇷 Türkçe</a>'}<span>${this.lesson ? 'Lesson ' + this.lesson : ''}</span><span class="who">👤 ${this.student()}</span>`;
     document.body.prepend(h);
     if (other || !('speechSynthesis' in window)) return;
-    this.initVoice();
-    setTimeout(() => { if (!this.voice) {
+    this.initVoice(); this.loadClips();
+    setTimeout(() => { if (!this.voice && !Object.keys(this.clips || {}).length) {
       const n = document.createElement('p'); n.className = 'warn';
       n.textContent = 'Tip: no Turkish voice found on this device. Sound may use an English accent. On a phone it usually works; on Windows add Turkish in Settings › Time & language › Speech.';
       document.querySelector('main')?.prepend(n);
