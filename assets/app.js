@@ -73,7 +73,7 @@ const App = {
     document.body.prepend(h);
     if (other || !('speechSynthesis' in window)) return;
     this.initVoice(); this.loadClips();
-    setTimeout(() => { if (!this.voice && !Object.keys(this.clips || {}).length) {
+    setTimeout(async () => { const m = await this.loadClips(); if (!this.voice && !Object.keys(m).length) {
       const n = document.createElement('p'); n.className = 'warn';
       n.textContent = 'Tip: no Turkish voice found on this device. Sound may use an English accent. On a phone it usually works; on Windows add Turkish in Settings › Time & language › Speech.';
       document.querySelector('main')?.prepend(n);
