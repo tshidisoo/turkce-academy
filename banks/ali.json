@@ -1,0 +1,629 @@
+{
+ "title": "Junior AI Academy",
+ "lessons": {
+  "1": [
+   {
+    "q": "How does an AI model learn?",
+    "options": [
+     "From lots of examples",
+     "By reading your mind",
+     "It already knows everything",
+     "From the internet only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your model says 'Cup 92%'. What is the 92%?",
+    "options": [
+     "How sure the AI is",
+     "How big the cup is",
+     "The battery level",
+     "The number of photos"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is the 4-part prompt formula?",
+    "options": [
+     "Role + Task + Rules + Example",
+     "Hello + Please + Thanks + Bye",
+     "Name + Age + School + Grade",
+     "Start + Middle + End + Title"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You want a model that tells a pen from a cup. How many classes do you need?",
+    "options": [
+     "2",
+     "1",
+     "10",
+     "0"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The model keeps getting the pen wrong. What is the best fix?",
+    "options": [
+     "Add more photos of the pen",
+     "Shout at the computer",
+     "Delete the cup class",
+     "Turn off the webcam"
+    ],
+    "answer": 0
+   }
+  ],
+  "2": [
+   {
+    "q": "Your emotion model only works when the room is bright. What is that called?",
+    "options": [
+     "Bias",
+     "A virus",
+     "A glitch in Scratch",
+     "Magic"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Best way to fix a biased model?",
+    "options": [
+     "Add more varied photos (light, angles, people)",
+     "Use fewer photos",
+     "Only test it once",
+     "Rename the classes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many classes does the emotion detector have?",
+    "options": [
+     "4: Happy, Sad, Surprised, Neutral",
+     "2: Yes and No",
+     "1: Happy",
+     "8"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A Bug Hunter's job is to…",
+    "options": [
+     "Find where the AI makes mistakes",
+     "Catch real insects",
+     "Make the AI faster",
+     "Hide the mistakes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why test with a different person?",
+    "options": [
+     "To check the model works for everyone",
+     "Because it is fun only",
+     "It changes the colours",
+     "It is not needed"
+    ],
+    "answer": 0
+   }
+  ],
+  "3": [
+   {
+    "q": "What does a pose model look at?",
+    "options": [
+     "Body position (points on your body)",
+     "Colours of your clothes",
+     "Your voice",
+     "The background only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is one of our 4 poses?",
+    "options": [
+     "T-Pose",
+     "Sleeping",
+     "Jumping jacks",
+     "Running"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Difference between an image model and a pose model?",
+    "options": [
+     "Image looks at the whole picture; pose tracks body points",
+     "They are exactly the same",
+     "Pose models use sound",
+     "Image models need no data"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do you share your trained model?",
+    "options": [
+     "Export it to a cloud link",
+     "Print it on paper",
+     "Email the webcam",
+     "You can't share it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why add a 'Neutral' pose?",
+    "options": [
+     "So the model knows when you're doing nothing special",
+     "To make it slower",
+     "It is a secret code",
+     "To delete other poses"
+    ],
+    "answer": 0
+   }
+  ],
+  "4": [
+   {
+    "q": "When you present your model to a parent, what should you explain?",
+    "options": [
+     "What it does, how it learned, what went wrong and the fix",
+     "Only the colours",
+     "Nothing, just show it",
+     "How much it cost"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where do you save your Level 1 work?",
+    "options": [
+     "Your Notion portfolio",
+     "The recycle bin",
+     "A sticky note",
+     "Nowhere"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A good demo starts with…",
+    "options": [
+     "Saying what your model does in one sentence",
+     "Turning the screen off",
+     "Asking for snacks",
+     "Skipping the test"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In Level 2 the AI will learn from…",
+    "options": [
+     "Text (words and messages)",
+     "Only photos",
+     "Smells",
+     "Music only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If the model makes a mistake during the demo, you should…",
+    "options": [
+     "Explain why and how you'd fix it",
+     "Hide the laptop",
+     "Say it never happens",
+     "Stop the demo"
+    ],
+    "answer": 0
+   }
+  ],
+  "5": [
+   {
+    "q": "Our kindness bot sorts messages into…",
+    "options": [
+     "Kind and mean",
+     "Big and small",
+     "Red and blue",
+     "Fast and slow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where did you train the text model?",
+    "options": [
+     "Machine Learning for Kids",
+     "Teachable Machine Pose",
+     "Google Slides",
+     "Notion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The Scratch pet changes costume because…",
+    "options": [
+     "The AI labels the message kind or mean",
+     "It is random",
+     "The parent clicks it",
+     "The internet is slow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "'Oh great, another Monday' can trick the AI. Why?",
+    "options": [
+     "Sarcasm: the words look kind but the meaning isn't",
+     "It has a spelling mistake",
+     "It's too short",
+     "Mondays are banned"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "To make the bot smarter you should…",
+    "options": [
+     "Add more example messages for each label",
+     "Use only one example",
+     "Remove the labels",
+     "Type in capitals"
+    ],
+    "answer": 0
+   }
+  ],
+  "6": [
+   {
+    "q": "Which tool lets Scratch use your Teachable Machine model?",
+    "options": [
+     "Stretch3 with TM2Scratch",
+     "Microsoft Word",
+     "Calculator",
+     "Paint"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In the Fruit Catcher game, what moves the basket?",
+    "options": [
+     "Your hand or body movement",
+     "The mouse only",
+     "The weather",
+     "Nothing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do you paste into Stretch3 to load your model?",
+    "options": [
+     "The model's share link",
+     "Your password",
+     "A photo",
+     "Your email"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which block repeats game actions all the time?",
+    "options": [
+     "forever",
+     "stop all",
+     "say hello",
+     "hide"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A good game needs a score and…",
+    "options": [
+     "A Game Over rule",
+     "No rules at all",
+     "Ten passwords",
+     "A broken sprite"
+    ],
+    "answer": 0
+   }
+  ],
+  "7": [
+   {
+    "q": "Choosing a label vs predicting a number. 'How strong a throw is needed?' is…",
+    "options": [
+     "Predicting a number",
+     "Choosing a label",
+     "Neither",
+     "A drawing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "'Is this message kind or mean?' is…",
+    "options": [
+     "Choosing a label",
+     "Predicting a number",
+     "A sound",
+     "A pose"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The more good examples the model gets, it usually becomes…",
+    "options": [
+     "More accurate",
+     "Less accurate",
+     "Invisible",
+     "Slower forever"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In Human vs AI, how do we decide the winner?",
+    "options": [
+     "Count who hits the target more (accuracy)",
+     "Who shouts loudest",
+     "Who is taller",
+     "Flip a coin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Prediction models learn from…",
+    "options": [
+     "Past examples with the right answers",
+     "Guessing with no data",
+     "Only colours",
+     "The sun"
+    ],
+    "answer": 0
+   }
+  ],
+  "8": [
+   {
+    "q": "How do you save your Scratch game?",
+    "options": [
+     "Download it as a .sb3 file",
+     "Take a screenshot only",
+     "Close the tab",
+     "Print it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "While a parent plays your game you should explain…",
+    "options": [
+     "How the AI inside it works",
+     "Nothing",
+     "The Wi-Fi password",
+     "How to delete it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A parent asks for a new feature. You…",
+    "options": [
+     "Code it live, step by step",
+     "Ignore it",
+     "Start a new game",
+     "Turn off the computer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What makes a game feel finished?",
+    "options": [
+     "Instructions, score and a clear ending",
+     "No title",
+     "Random bugs",
+     "No sprites"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Level 2 certificate means you can…",
+    "options": [
+     "Build AI-powered games",
+     "Fly a plane",
+     "Fix any phone",
+     "Speak Turkish"
+    ],
+    "answer": 0
+   }
+  ],
+  "9": [
+   {
+    "q": "An AI 'hallucination' is when…",
+    "options": [
+     "AI says something false as if it were true",
+     "AI falls asleep",
+     "The screen flickers",
+     "AI draws a picture"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do you fact-check an AI answer?",
+    "options": [
+     "Compare it with a trusted source",
+     "Ask the same AI again",
+     "Believe it if it sounds smart",
+     "Guess"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is a trusted source for facts?",
+    "options": [
+     "An encyclopedia or official website",
+     "A random comment",
+     "A joke video",
+     "Your own guess"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If AI helped you make a slide, you should…",
+    "options": [
+     "Credit the AI honestly",
+     "Hide it",
+     "Say a friend did it",
+     "Delete the slide"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "AI is best used as…",
+    "options": [
+     "A helper you double-check",
+     "A boss you always obey",
+     "A toy only",
+     "Something that is never wrong"
+    ],
+    "answer": 0
+   }
+  ],
+  "10": [
+   {
+    "q": "In the Smart Secret Vault, when does it open?",
+    "options": [
+     "When BOTH the pose and the voice are right",
+     "When only one is right",
+     "Never",
+     "Any time"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which block checks two things at once?",
+    "options": [
+     "and",
+     "or",
+     "forever",
+     "say"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Chaining two models means…",
+    "options": [
+     "Using two AIs together in one system",
+     "Deleting one model",
+     "Training on one photo",
+     "Connecting a bike chain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What should happen on wrong input?",
+    "options": [
+     "An alarm goes off",
+     "The vault opens",
+     "Nothing at all",
+     "The game closes forever"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why use two checks instead of one?",
+    "options": [
+     "It is harder to trick, so safer",
+     "It looks pretty",
+     "It's faster",
+     "No reason"
+    ],
+    "answer": 0
+   }
+  ],
+  "11": [
+   {
+    "q": "Which language gives a web page its structure?",
+    "options": [
+     "HTML",
+     "CSS",
+     "Python",
+     "Scratch"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which language changes colours and style?",
+    "options": [
+     "CSS",
+     "HTML",
+     "JavaScript",
+     "SQL"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which language makes buttons do things?",
+    "options": [
+     "JavaScript",
+     "CSS",
+     "HTML",
+     "Notion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do you open your .html file?",
+    "options": [
+     "Double-click it to open in the browser",
+     "Print it",
+     "Email it to yourself only",
+     "You can't"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Before asking AI to write code, you should…",
+    "options": [
+     "Plan the app in plain words",
+     "Guess",
+     "Copy someone else's game",
+     "Skip planning"
+    ],
+    "answer": 0
+   }
+  ],
+  "12": [
+   {
+    "q": "How many projects go in your graduation portfolio?",
+    "options": [
+     "3",
+     "1",
+     "20",
+     "None"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A good reflection says…",
+    "options": [
+     "What you learned and how you grew since Lesson 1",
+     "Only what was boring",
+     "Nothing",
+     "Your password"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Junior AI Graduates can…",
+    "options": [
+     "Train, test and build with AI responsibly",
+     "Do no coding",
+     "Only watch videos",
+     "Believe all AI answers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When presenting to family, you should…",
+    "options": [
+     "Show the project working and explain it",
+     "Read silently",
+     "Hide mistakes",
+     "Skip the demo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What comes after graduation?",
+    "options": [
+     "Choose your next learning track",
+     "Stop learning",
+     "Delete projects",
+     "Nothing"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

@@ -45,11 +45,13 @@ const App = {
   },
   shuffle(a) { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; },
   header(title) {
-    document.title = title + ' · Türkçe';
+    // Quizzes from banks/ (Ali, Khayelihle) are not Turkish lessons: neutral header, no voice tip.
+    const other = !!Q.get('bank');
+    document.title = title + (other ? '' : ' · Türkçe');
     const h = document.createElement('header');
-    h.innerHTML = `<a href="index.html">🇹🇷 Türkçe</a><span>${this.lesson ? 'Lesson ' + this.lesson : ''}</span><span class="who">👤 ${this.student()}</span>`;
+    h.innerHTML = `${other ? '<span>🎓 Lesson quiz</span>' : '<a href="index.html">🇹🇷 Türkçe</a>'}<span>${this.lesson ? 'Lesson ' + this.lesson : ''}</span><span class="who">👤 ${this.student()}</span>`;
     document.body.prepend(h);
-    if (!('speechSynthesis' in window)) return;
+    if (other || !('speechSynthesis' in window)) return;
     this.initVoice();
     setTimeout(() => { if (!this.voice) {
       const n = document.createElement('p'); n.className = 'warn';

@@ -7,3 +7,9 @@ Clickable activities, quizzes and progress check-ins for the *Türkçe for Every
 - `done.html?l=N`: end-of-lesson check-in.
 - Every activity emails results through Formspree. Put the form ID in `assets/config.js`.
 - Lesson data: `lessons.json`. Hand-written quiz banks for other courses go in `banks/<name>.json`.
+
+## Quizzes for other courses
+- Ali (Junior AI Academy): `quiz.html?bank=ali&l=N&student=Ali`
+- Khayelihle (Data Science Academy): `quiz.html?bank=khayelihle&l=N&student=Khayelihle`
+
+Each lesson has 5 questions in `banks/<name>.json`. In each question the first option is the right one (`"answer": 0`); the page shuffles the options. The score is emailed through Formspree like the Turkish activities.

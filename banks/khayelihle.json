@@ -1,0 +1,629 @@
+{
+ "title": "Data Science Academy",
+ "lessons": {
+  "1": [
+   {
+    "q": "In a data table, each row is…",
+    "options": [
+     "One record (e.g. one sale)",
+     "One detail like the date",
+     "A chart",
+     "A formula"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is the data analysis loop?",
+    "options": [
+     "Ask → Get → Clean → Explore → Analyse → Share → Act",
+     "Clean → Ask → Delete → Share",
+     "Get → Share → Ask",
+     "Analyse → Guess → Done"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Data analysts mainly answer…",
+    "options": [
+     "What happened and why?",
+     "Only what will happen?",
+     "Who is to blame?",
+     "Nothing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Each column in a table is…",
+    "options": [
+     "One detail (date, product, total)",
+     "One sale",
+     "An error",
+     "A chart title"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Data scientists also try to…",
+    "options": [
+     "Predict what will happen",
+     "Only type data",
+     "Make charts pretty",
+     "Delete old data"
+    ],
+    "answer": 0
+   }
+  ],
+  "2": [
+   {
+    "q": "Every Excel formula starts with…",
+    "options": [
+     "=",
+     "#",
+     "$",
+     "@"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does $A$1 do when copying a formula?",
+    "options": [
+     "Keeps the cell reference fixed",
+     "Adds dollars",
+     "Deletes the cell",
+     "Makes it bold"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "#DIV/0! means…",
+    "options": [
+     "You divided by zero",
+     "A typo in the function name",
+     "Text where a number should be",
+     "The file is broken"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "#NAME? usually means…",
+    "options": [
+     "A typo in the formula",
+     "Divided by zero",
+     "Missing row",
+     "Too many columns"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ctrl+T in Excel/Sheets data…",
+    "options": [
+     "Turns the range into a Table",
+     "Prints it",
+     "Deletes it",
+     "Translates it"
+    ],
+    "answer": 0
+   }
+  ],
+  "3": [
+   {
+    "q": "Before cleaning data you should…",
+    "options": [
+     "Copy the sheet and clean the copy",
+     "Edit the original directly",
+     "Delete blank columns first",
+     "Sort randomly"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "After each cleaning fix you should…",
+    "options": [
+     "Check row counts and totals",
+     "Save over the original",
+     "Close the file",
+     "Add colours"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Most of a data analyst's time goes into…",
+    "options": [
+     "Cleaning data",
+     "Making logos",
+     "Printing",
+     "Meetings only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A lookup (XLOOKUP) is used to…",
+    "options": [
+     "Pull matching info from another table",
+     "Delete duplicates",
+     "Make a chart",
+     "Count words"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "'Coke', 'coke ' and 'COKE' in one column is a problem of…",
+    "options": [
+     "Inconsistent text",
+     "Missing values",
+     "Dates",
+     "Formulas"
+    ],
+    "answer": 0
+   }
+  ],
+  "4": [
+   {
+    "q": "A PivotTable is…",
+    "options": [
+     "A drag-and-drop summary of data",
+     "A type of chart colour",
+     "A cleaning tool",
+     "A formula error"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Best chart to show change over time?",
+    "options": [
+     "Line chart",
+     "Pie chart",
+     "Table",
+     "Scatter only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A pie chart should only be used for…",
+    "options": [
+     "2–4 parts of a whole",
+     "Trends over 12 months",
+     "Comparing 20 products",
+     "Any data"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A good chart title is…",
+    "options": [
+     "The finding, e.g. 'Saturday is the busiest day'",
+     "'Chart 1'",
+     "The file name",
+     "Blank"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A dashboard should answer…",
+    "options": [
+     "3–5 key questions on one screen",
+     "Every possible question",
+     "Nothing",
+     "Only one number"
+    ],
+    "answer": 0
+   }
+  ],
+  "5": [
+   {
+    "q": "Which is pulled by extreme values?",
+    "options": [
+     "The mean (average)",
+     "The median",
+     "The count",
+     "The mode only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When a few sales are huge, which is safer to report?",
+    "options": [
+     "Median",
+     "Mean",
+     "Sum",
+     "Max"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A small standard deviation means sales are…",
+    "options": [
+     "Steady",
+     "Unpredictable",
+     "Wrong",
+     "Missing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ice cream sales and sunburn rise together. This shows…",
+    "options": [
+     "Correlation, not proof of cause",
+     "Ice cream causes sunburn",
+     "Sunburn causes ice cream",
+     "Nothing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The median is…",
+    "options": [
+     "The middle value when sorted",
+     "The biggest value",
+     "The total",
+     "The most common error"
+    ],
+    "answer": 0
+   }
+  ],
+  "6": [
+   {
+    "q": "In Colab, how do you run a cell?",
+    "options": [
+     "Shift+Enter",
+     "Ctrl+P",
+     "Alt+F4",
+     "Double-click the title"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When Python shows an error, read first…",
+    "options": [
+     "The last line",
+     "The first line only",
+     "Nothing, just retry",
+     "The file name"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Python's big advantage over Excel is…",
+    "options": [
+     "Huge data and repeatable with one click",
+     "It has nicer colours",
+     "It needs no typing",
+     "It works offline only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "total = 25 * 3 stores what in total?",
+    "options": [
+     "75",
+     "253",
+     "'25 * 3'",
+     "Error"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Google Colab is…",
+    "options": [
+     "A free Python notebook in the browser",
+     "A spreadsheet",
+     "A database",
+     "A chart tool"
+    ],
+    "answer": 0
+   }
+  ],
+  "7": [
+   {
+    "q": "In pandas, a table is called a…",
+    "options": [
+     "DataFrame",
+     "Worksheet",
+     "Pivot",
+     "List"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "pandas equivalent of SUMIF?",
+    "options": [
+     "groupby().sum()",
+     "merge()",
+     "head()",
+     "print()"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "pandas equivalent of XLOOKUP?",
+    "options": [
+     "merge()",
+     "sum()",
+     "sort_values()",
+     "drop()"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "df[df['category']=='Drinks'] does what?",
+    "options": [
+     "Filters to only Drinks rows",
+     "Deletes Drinks",
+     "Adds a Drinks column",
+     "Counts all rows"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "pandas equivalent of a PivotTable?",
+    "options": [
+     "pivot_table()",
+     "read_csv()",
+     "len()",
+     "describe() only"
+    ],
+    "answer": 0
+   }
+  ],
+  "8": [
+   {
+    "q": "Pattern for every cleaning fix?",
+    "options": [
+     "Look → Fix → Check",
+     "Fix → Delete → Save",
+     "Guess → Fix",
+     "Check → Stop"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Three choices for missing values?",
+    "options": [
+     "Drop, fill or flag",
+     "Ignore, hide, delete file",
+     "Colour, bold, sort",
+     "Copy, paste, print"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why clean in Python instead of by hand?",
+    "options": [
+     "It's repeatable on next month's data",
+     "It's prettier",
+     "Excel can't open CSVs",
+     "It's required by law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "After choosing how to handle missing values you should…",
+    "options": [
+     "Write down why you chose it",
+     "Hide it",
+     "Delete the column",
+     "Forget it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "df.duplicated() helps you find…",
+    "options": [
+     "Duplicate rows",
+     "Missing columns",
+     "Charts",
+     "Errors in formulas"
+    ],
+    "answer": 0
+   }
+  ],
+  "9": [
+   {
+    "q": "Each chart should make…",
+    "options": [
+     "One point",
+     "As many points as possible",
+     "No point",
+     "Three points"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Story order for presenting data?",
+    "options": [
+     "Context → Finding → So what → Action",
+     "Action → Context",
+     "Finding only",
+     "Charts → Tables → End"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Colour tip for clear charts?",
+    "options": [
+     "Grey everything, colour only what matters",
+     "Use rainbow colours",
+     "All red",
+     "No labels"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Best chart title?",
+    "options": [
+     "'Staples bring in almost half the money'",
+     "'Sales by category'",
+     "'Figure 3'",
+     "'Chart'"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The 'so what' step tells the audience…",
+    "options": [
+     "Why the finding matters to them",
+     "The file name",
+     "Your age",
+     "The software version"
+    ],
+    "answer": 0
+   }
+  ],
+  "10": [
+   {
+    "q": "SQL is used to…",
+    "options": [
+     "Ask questions of a database",
+     "Draw charts",
+     "Write emails",
+     "Edit photos"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "SQL WHERE is like…",
+    "options": [
+     "A filter",
+     "A PivotTable",
+     "XLOOKUP",
+     "A chart"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "SQL GROUP BY is like…",
+    "options": [
+     "A PivotTable",
+     "A filter",
+     "Sorting only",
+     "Deleting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "SQL JOIN is like…",
+    "options": [
+     "XLOOKUP",
+     "SUM",
+     "A pie chart",
+     "Ctrl+T"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "SQL actually runs which clause first?",
+    "options": [
+     "FROM",
+     "SELECT",
+     "ORDER BY",
+     "HAVING"
+    ],
+    "answer": 0
+   }
+  ],
+  "11": [
+   {
+    "q": "Predicting a number (e.g. tomorrow's sales) is…",
+    "options": [
+     "Regression",
+     "Classification",
+     "Clustering",
+     "Cleaning"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Predicting a category (survived or not) is…",
+    "options": [
+     "Classification",
+     "Regression",
+     "Sorting",
+     "A pivot"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Usual train/test split?",
+    "options": [
+     "80% train, 20% test",
+     "100% train, 0% test",
+     "10% train, 90% test",
+     "50% train only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why test on data the model hasn't seen?",
+    "options": [
+     "Testing on seen data is cheating and hides errors",
+     "It's faster",
+     "It looks nicer",
+     "No reason"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Before trusting a model, beat a…",
+    "options": [
+     "Simple baseline like 'predict the average'",
+     "Competitor",
+     "Bigger model",
+     "Deadline"
+    ],
+    "answer": 0
+   }
+  ],
+  "12": [
+   {
+    "q": "What impresses clients most?",
+    "options": [
+     "2–3 finished projects",
+     "10 certificates",
+     "A long CV",
+     "Many logins"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Best data for your own project?",
+    "options": [
+     "Data you care about",
+     "The hardest data online",
+     "Random numbers",
+     "No data"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Claude's role in your project?",
+    "options": [
+     "An analyst colleague; you decide and check the numbers",
+     "The boss",
+     "It does everything unchecked",
+     "No role"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A client asks 'What should I do on Monday?' You answer with…",
+    "options": [
+     "A clear action backed by your finding",
+     "A list of formulas",
+     "'I don't know'",
+     "All the raw data"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "'How sure are you?' is best answered with…",
+    "options": [
+     "Honest limits of your data and model",
+     "'100%, always'",
+     "Silence",
+     "A joke"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

@@ -9,7 +9,7 @@ const id=Q.get('id')||('L'+App.lesson),bank=Q.get('bank');
 const clean=s=>s.replace(/\s*\(.*?\)\s*/g,' ').replace(/\.\.\./g,'').trim();
 async function build(){
  // Custom banks (e.g. banks/ali.json) hold hand-written questions per lesson.
- if(bank){const b=await fetch(`banks/${bank}.json`).then(r=>r.json());document.getElementById('t').textContent='📝 '+b.title+' · Lesson '+App.lesson;
+ if(bank){const b=await fetch(`banks/${bank}.json`).then(r=>r.json());window.COURSE=b.title;document.getElementById('t').textContent='📝 '+b.title+' · Lesson '+App.lesson;
   return App.shuffle(b.lessons[String(App.lesson)]).map(x=>({q:x.q,opts:App.shuffle(x.options),a:x.options[x.answer]}));}
  const all=await App.lessons();let ls;
  if(id==='FINAL'){ls=all;document.getElementById('t').textContent='🏁 Final Survival Test';}
